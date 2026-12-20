@@ -64,20 +64,20 @@ Posizione dei porti singoli di `port_flows_clean.csv`, creata da `src/build_port
 | `port_locode` | Codice UN/LOCODE |
 | `port_name` | Nome del porto |
 | `country` | Paese del porto |
-| `lat`, `lon` | Latitudine e longitudine in gradi decimali (vuote per 3 porti su 480) |
+| `lat`, `lon` | Latitudine e longitudine in gradi decimali (vuote per 2 porti su 480) |
 | `coord_source` | `world_port_index`, `unlocode`, `emodnet (<fonte>)` oppure `openstreetmap (<luogo>)` |
 
 Fonti: World Port Index (NGA, copia di datahub.io), UN/LOCODE (UNECE, copia di datahub.io) e, per i porti piccoli
 rimasti, EMODnet (livello `portlocations`, basato sul dataset GISCO di Eurostat) e OpenStreetMap (Nominatim).
 Le coordinate coprono il 99,4% dei volumi del 2025.
 - Le coordinate UN/LOCODE sono approssimate (~1–2 km).
-- Le 34 coordinate `emodnet` vengono dal dataset GISCO di Eurostat (livello `portlocations`). Per 5 porti (Norderney, Avedøreværkets Havn, Tunnel Port Rødby, Poros Troizinias, Skopelos) il punto di OpenStreetMap cadeva in paese o in zone non portuali (differenza di 3,7–4,7 km), per gli altri 28 la differenza era sotto i 3 km.
+- Le 35 coordinate `emodnet` vengono dal dataset GISCO di Eurostat (livello `portlocations`). Per 5 porti (Norderney, Avedøreværkets Havn, Tunnel Port Rødby, Poros Troizinias, Skopelos) il punto di OpenStreetMap cadeva in paese o in zone non portuali (differenza di 3,7–4,7 km), per Stavros Chalkidikis il porto non aveva altre coordinate (punto confermato da una ricerca indipendente, a circa 10 m), per gli altri 28 la differenza era sotto i 3 km.
 - Le 5 coordinate `openstreetmap` (Eolie, Föhr, Avedore Rastofhavn, Playa Blanca, Falconara Marittima) indicano il centro abitato, l'isola o l'impianto del porto, non il molo. Precisione: qualche km.
 - **Falconara Marittima** è posizionata sulla raffineria API (OpenStreetMap): i terminali veri sono in mare (un'isola artificiale a 3,6 km e una piattaforma a 16 km) e non sono localizzati. Il punto di EMODnet cade nel comune di Ancona ed è stato scartato.
 - **Playa Blanca** resta sul paese di OpenStreetMap: il punto di EMODnet è un altro porto turistico (Puerto Calero, 13,6 km).
 - Le sei sedi dei gruppi divisi (Antwerpen, Zeebrugge, Le Havre, Rouen, Vlissingen, Terneuzen) hanno la posizione del World Port Index.
-- Senza coordinate restano 3 voci, da escludere dalle mappe: la voce riservata dell'Estonia, "Greece (ship to ship transfer)"
-  (aggregati senza posizione) e Stavros Chalkidikis (due località possibili, volume di 25 mila tonnellate).
+- Senza coordinate restano 2 voci, da escludere dalle mappe: la voce riservata dell'Estonia, "Greece (ship to ship transfer)"
+  (aggregati senza posizione).
 
 Nota: la Cina compare solo come `CN_X_HK` ("Cina esclusa Hong Kong"), che è classificata come `country`. Hong Kong (`HK`) è un partner a parte.
 

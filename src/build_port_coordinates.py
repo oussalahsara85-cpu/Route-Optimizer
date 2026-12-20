@@ -35,6 +35,7 @@ EMODNET_PORTS = {
     "DKTHR": (54.658000, 11.352426, "Tunnel Harbour Rødbyhavn"),  # Tunnel Port Rødby
     "GRPTR": (37.499878, 23.450684, "GISCO"),           # Poros Troizinias
     "GRSKO": (39.124512, 23.729492, "GISCO"),           # Skopelos
+    "GRSHA": (40.666077, 23.701477, "GISCO"),           # Stavros Chalkidikis
     "DEBSK": (54.421326, 11.189087, "GISCO"),  # Burgstaaken/Fehmarn
     "DEDAG": (54.730103, 8.688110, "GISCO"),  # Dagebüll
     "DEGRD": (54.099915, 13.383728, "GISCO"),  # Greifswald

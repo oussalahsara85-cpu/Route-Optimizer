@@ -55,7 +55,7 @@ python src/build_country_centroids.py # punto di riferimento di ogni paese in da
 - Coordinate dei porti: [World Port Index](https://msi.nga.mil/Publications/WPI) (NGA) e [UN/LOCODE](https://unece.org/trade/cefact/unlocode-code-list-country-and-territory) (UNECE), nelle copie di [datahub.io](https://datahub.io/core/world-port-index). Condizioni di riuso da verificare prima della pubblicazione finale.
 - Punti di Taiwan e Kosovo: [Natural Earth](https://www.naturalearthdata.com/) (dominio pubblico).
 - Punti dei paesi: © EuroGeographics per i confini amministrativi, tramite [Eurostat GISCO](https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics).
-- Posizione di 34 porti minori: [EMODnet Human Activities](https://emodnet.ec.europa.eu/en/human-activities) (livello `portlocations`, dal dataset GISCO di Eurostat). Condizioni di riuso da verificare.
+- Posizione di 35 porti minori: [EMODnet Human Activities](https://emodnet.ec.europa.eu/en/human-activities) (livello `portlocations`, dal dataset GISCO di Eurostat). Condizioni di riuso da verificare.
 - Posizione di 5 porti minori: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors (licenza ODbL), approssimata al centro abitato.
 - Il riuso richiede la citazione della fonte. Le condizioni vanno verificate sul sito Eurostat prima della pubblicazione finale.
 
