@@ -25,6 +25,7 @@ Ogni fase termina con un commit su GitHub (vedi "Flusso di lavoro Git" nel READM
 - [ ] Squilibri: merci caricate vs scaricate per paese
 - [ ] Porti: concentrazione per paese e per porto, dipendenza da pochi partner
 - [ ] Confronto strada vs mare per paese
+- [ ] Regola per le voci non localizzabili (Estonia riservata, trasbordi nave-nave in Grecia): nei totali, fuori da mappe e KPI per porto, con riga di riconciliazione ai totali Eurostat
 - [ ] Valutazione della robustezza: cosa succede se un corridoio o un porto si ferma
 
 ## Fase 3 – Mappe Kepler.gl

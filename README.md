@@ -24,6 +24,7 @@ Descrizione delle colonne in [docs/data_dictionary.md](docs/data_dictionary.md).
 - Per i porti il partner è un paese o un'area, non un altro porto.
 - Dal 2022 Eurostat dà un solo dato per Antwerp-Bruges e per HAROPA (e dal 2011 per Zeeland Seaports). Le sedi sono state separate con la quota dell'ultimo anno in cui erano pubblicate separate: sono **stime**, dichiarate nelle colonne `split_method` e `share_year`.
 - Alcuni paesi hanno dati riservati (per esempio l'Estonia nei porti).
+- **Voci non localizzabili.** Due voci di Eurostat non sono porti: i dati riservati dell'Estonia (più porti uniti) e i trasbordi nave-nave in Grecia (19.394 mila tonnellate nel 2025, lo 0,6% dei porti). Restano nei **totali** (per paese e generale), che così coincidono con Eurostat. Sono invece esclusi dalle mappe e dai KPI e dalle classifiche per singolo porto, e il notebook mostra una riga di riconciliazione con il volume non localizzato.
 
 ## Struttura
 | Cartella | Contenuto |
