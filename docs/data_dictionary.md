@@ -30,7 +30,7 @@ Merci dei porti principali. Tabelle `mar_go_am_<paese>`, tutti i tipi di carico 
 | `direction` | `IN` = merci in entrata, `OUT` = merci in uscita |
 | `partner` | Codice del paese o dell'area partner |
 | `partner_name` | Nome del partner |
-| `partner_kind` | `country` = paese; `subregion` = sotto-area di un paese (es. `US_3`); `total` = totale di tutti i partner; `unknown` = non noto |
+| `partner_kind` | `country` = paese; `subregion` = sotto-area di un paese (es. `US_3`); `total` = totale di tutti i partner; `unknown` = non noto o non specificato (`UNK`, `*_NSP`) |
 | `thousand_tonnes` | Migliaia di tonnellate |
 
 ## data/processed/port_flows_clean.csv
@@ -65,15 +65,39 @@ Posizione dei porti singoli di `port_flows_clean.csv`, creata da `src/build_port
 | `port_name` | Nome del porto |
 | `country` | Paese del porto |
 | `lat`, `lon` | Latitudine e longitudine in gradi decimali (vuote per 3 porti su 480) |
-| `coord_source` | `world_port_index`, `unlocode` oppure `openstreetmap (<luogo>)` |
+| `coord_source` | `world_port_index`, `unlocode`, `emodnet (<fonte>)` oppure `openstreetmap (<luogo>)` |
 
 Fonti: World Port Index (NGA, copia di datahub.io), UN/LOCODE (UNECE, copia di datahub.io) e, per i porti piccoli
-rimasti, OpenStreetMap (Nominatim). Le coordinate coprono il 99,4% dei volumi del 2025.
+rimasti, EMODnet (livello `portlocations`, basato sul dataset GISCO di Eurostat) e OpenStreetMap (Nominatim).
+Le coordinate coprono il 99,4% dei volumi del 2025.
 - Le coordinate UN/LOCODE sono approssimate (~1–2 km).
-- Le 39 coordinate `openstreetmap` indicano il centro abitato, l'isola o l'impianto del porto, non il molo. Precisione: qualche km.
+- Le 34 coordinate `emodnet` vengono dal dataset GISCO di Eurostat (livello `portlocations`). Per 5 porti (Norderney, Avedøreværkets Havn, Tunnel Port Rødby, Poros Troizinias, Skopelos) il punto di OpenStreetMap cadeva in paese o in zone non portuali (differenza di 3,7–4,7 km), per gli altri 28 la differenza era sotto i 3 km.
+- Le 5 coordinate `openstreetmap` (Eolie, Föhr, Avedore Rastofhavn, Playa Blanca, Falconara Marittima) indicano il centro abitato, l'isola o l'impianto del porto, non il molo. Precisione: qualche km.
+- **Falconara Marittima** è posizionata sulla raffineria API (OpenStreetMap): i terminali veri sono in mare (un'isola artificiale a 3,6 km e una piattaforma a 16 km) e non sono localizzati. Il punto di EMODnet cade nel comune di Ancona ed è stato scartato.
+- **Playa Blanca** resta sul paese di OpenStreetMap: il punto di EMODnet è un altro porto turistico (Puerto Calero, 13,6 km).
 - Le sei sedi dei gruppi divisi (Antwerpen, Zeebrugge, Le Havre, Rouen, Vlissingen, Terneuzen) hanno la posizione del World Port Index.
 - Senza coordinate restano 3 voci, da escludere dalle mappe: la voce riservata dell'Estonia, "Greece (ship to ship transfer)"
   (aggregati senza posizione) e Stavros Chalkidikis (due località possibili, volume di 25 mila tonnellate).
+
+Nota: la Cina compare solo come `CN_X_HK` ("Cina esclusa Hong Kong"), che è classificata come `country`. Hong Kong (`HK`) è un partner a parte.
+
+## data/processed/country_centroids.csv
+Un punto di riferimento per ogni paese, per disegnare gli archi sulla mappa. Creato da `src/build_country_centroids.py`.
+
+| Colonna | Descrizione |
+|---|---|
+| `country` | Codice Eurostat del paese (`EL` = Grecia, `UK` = Regno Unito). Per unirlo ai flussi: `origin`, `destination` o `partner` |
+| `country_name` | Nome in inglese |
+| `lat`, `lon` | Latitudine e longitudine in gradi decimali |
+| `method` | `centroid`, `representative_point` oppure `alias_of_<codice>` |
+| `source` | `GISCO` o `Natural Earth` (fonte dei confini da cui è calcolato il punto) |
+
+- Il punto è il centro del **poligono più grande** del paese (la terraferma): niente isole né territori d'oltremare, che sposterebbero il centro (per esempio la Guyana francese per la Francia).
+- Se il centro cade fuori dal paese (caso di Norvegia, Croazia, Guyana, Somalia, Vietnam) si usa un punto interno.
+- `CN_X_HK` usa il punto della Cina (`alias_of_CN`).
+- **Taiwan e Kosovo** non sono nei confini GISCO: i loro punti sono calcolati dai confini di Natural Earth (dominio pubblico), con lo stesso metodo degli altri paesi.
+- Restano senza punto `AN` (Antille Olandesi, sciolte), `IO` e `MF`: pesano meno di 0,01% dei volumi dei porti.
+- Fonti: © EuroGeographics per i confini amministrativi, tramite Eurostat GISCO; Natural Earth per Taiwan e Kosovo.
 
 ## Attenzione quando si somma
 - Le righe `partner_kind = total` sono già la somma degli altri partner. Non sommarle insieme ai singoli partner.
@@ -81,3 +105,4 @@ rimasti, OpenStreetMap (Nominatim). Le coordinate coprono il 99,4% dei volumi de
 - Per analisi sui singoli porti usare `port_kind = port`.
 - Il codice partner `NA` (Namibia) viene letto da pandas come valore mancante: aprire il file con `keep_default_na=False`.
 - L'Estonia ha solo una voce aggregata, per riservatezza dei dati.
+- **HaminaKotka**: Eurostat unisce Hamina e Kotka (separate fino al 2010) in un'unica voce. Il punto è a Mussalo (EMODnet, dato del porto), il porto principale. Il volume include anche Hamina, a circa 17 km, e non è stato diviso.

@@ -105,8 +105,9 @@ def fetch_ports() -> pd.DataFrame:
     # Partner: TOTAL (somma, da non sommare ai singoli), paese, sotto-area di un paese (es. US_3), ignoto
     df["partner_kind"] = "country"
     df.loc[df["partner"].str.contains("_"), "partner_kind"] = "subregion"
+    df.loc[df["partner"] == "CN_X_HK", "partner_kind"] = "country"  # Cina esclusa Hong Kong: è la Cina intera
     df.loc[df["partner"] == "TOTAL", "partner_kind"] = "total"
-    df.loc[df["partner"] == "UNK", "partner_kind"] = "unknown"
+    df.loc[df["partner"].isin(["UNK"]) | df["partner"].str.endswith("_NSP"), "partner_kind"] = "unknown"
     return df[["year", "country", "port", "port_locode", "port_name", "port_kind", "direction",
                "partner", "partner_name", "partner_kind", "thousand_tonnes"]].sort_values(
         ["year", "country", "port", "direction", "partner"])

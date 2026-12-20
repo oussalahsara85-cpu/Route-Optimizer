@@ -47,12 +47,16 @@ pip install -r requirements.txt
 python src/fetch_eurostat.py          # scarica i dati in data/raw/eurostat
 python src/split_grouped_ports.py     # divide i tre porti raggruppati in sedi singole
 python src/build_port_coordinates.py  # coordinate dei porti in data/processed
+python src/build_country_centroids.py # punto di riferimento di ogni paese in data/processed
 ```
 
 ## Fonti
 - Eurostat, [trasporto merci su strada](https://ec.europa.eu/eurostat/statistics-explained/index.php/Road_freight_transport_statistics) e statistiche sui porti marittimi (`mar_go_am_*`).
 - Coordinate dei porti: [World Port Index](https://msi.nga.mil/Publications/WPI) (NGA) e [UN/LOCODE](https://unece.org/trade/cefact/unlocode-code-list-country-and-territory) (UNECE), nelle copie di [datahub.io](https://datahub.io/core/world-port-index). Condizioni di riuso da verificare prima della pubblicazione finale.
-- Posizione di 39 porti minori: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors (licenza ODbL), approssimata al centro abitato.
+- Punti di Taiwan e Kosovo: [Natural Earth](https://www.naturalearthdata.com/) (dominio pubblico).
+- Punti dei paesi: © EuroGeographics per i confini amministrativi, tramite [Eurostat GISCO](https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics).
+- Posizione di 34 porti minori: [EMODnet Human Activities](https://emodnet.ec.europa.eu/en/human-activities) (livello `portlocations`, dal dataset GISCO di Eurostat). Condizioni di riuso da verificare.
+- Posizione di 5 porti minori: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors (licenza ODbL), approssimata al centro abitato.
 - Il riuso richiede la citazione della fonte. Le condizioni vanno verificate sul sito Eurostat prima della pubblicazione finale.
 
 ## Flusso di lavoro Git

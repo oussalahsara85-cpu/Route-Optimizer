@@ -1,0 +1,267 @@
+country,country_name,lat,lon,method,source
+CC,Cocos (Keeling) Islands,-11.8329,96.8236,centroid,GISCO
+CD,Democratic Republic of The Congo,-2.8476,23.6657,centroid,GISCO
+CF,Central African Republic,6.5553,20.4674,centroid,GISCO
+CG,Congo,-0.8545,15.2209,centroid,GISCO
+CH,Switzerland,46.7972,8.2099,centroid,GISCO
+CI,Côte D’Ivoire,7.602,-5.54,centroid,GISCO
+CK,Cook Islands,-8.9698,-157.9964,centroid,GISCO
+AD,Andorra,42.5653,1.6472,centroid,GISCO
+AE,United Arab Emirates,23.9256,54.3737,centroid,GISCO
+AF,Afghanistan,33.747,65.9695,centroid,GISCO
+AG,Antigua and Barbuda,16.9048,-62.352,centroid,GISCO
+AI,Anguilla,18.5885,-63.4267,centroid,GISCO
+AL,Albania,41.1246,20.0725,centroid,GISCO
+AM,Armenia,40.2761,44.9332,centroid,GISCO
+AO,Angola,-12.2896,17.5694,centroid,GISCO
+AQ,Antarctica,-75.4965,28.1531,centroid,GISCO
+AR,Argentina,-34.168,-64.9407,centroid,GISCO
+AS,American Samoa,-11.0544,-171.087,centroid,GISCO
+AT,Austria,47.5719,14.1093,centroid,GISCO
+AU,Australia,-25.1252,134.2908,centroid,GISCO
+AW,Aruba,12.5343,-70.0046,centroid,GISCO
+AZ,Azerbaijan,40.3471,47.6449,centroid,GISCO
+BA,Bosnia and Herzegovina,44.1508,17.8072,centroid,GISCO
+BB,Barbados,13.1572,-59.5543,centroid,GISCO
+BD,Bangladesh,23.8353,90.3181,centroid,GISCO
+BE,Belgium,50.6338,4.6709,centroid,GISCO
+BF,Burkina Faso,12.2685,-1.7531,centroid,GISCO
+BG,Bulgaria,42.7407,25.2414,centroid,GISCO
+BH,Bahrain,26.291,50.6929,centroid,GISCO
+BI,Burundi,-3.3491,29.9047,centroid,GISCO
+BJ,Benin,9.6506,2.3393,centroid,GISCO
+BL,Saint Barthélemy,17.9404,-62.8338,centroid,GISCO
+BM,Bermuda,32.3359,-64.6776,centroid,GISCO
+BN,Brunei,4.5185,114.5819,centroid,GISCO
+BO,Bolivia,-16.6435,-64.6613,centroid,GISCO
+BQ,"Bonaire, Sint Eustatius and Saba",12.1587,-68.3112,centroid,GISCO
+BR,Brazil,-10.4242,-53.1427,centroid,GISCO
+BS,Bahamas,24.6647,-78.0559,centroid,GISCO
+BT,Bhutan,27.3918,90.4254,centroid,GISCO
+BV,Bouvet Island,-54.4613,3.2976,centroid,GISCO
+BW,Botswana,-22.1318,23.8182,centroid,GISCO
+BY,Belarus,53.478,28.042,centroid,GISCO
+CA,Canada,56.9398,-98.4382,centroid,GISCO
+IT,Italy,43.459,12.2041,centroid,GISCO
+JE,Jersey,49.2297,-2.1927,centroid,GISCO
+JM,Jamaica,18.1729,-77.3251,centroid,GISCO
+JO,Jordan,31.2314,36.7692,centroid,GISCO
+JP,Japan,36.346,137.549,centroid,GISCO
+KE,Kenya,0.5165,37.8668,centroid,GISCO
+CL,Chile,-36.2785,-71.2844,centroid,GISCO
+CM,Cameroon,5.6678,12.7477,centroid,GISCO
+CN,China,35.6608,103.6521,centroid,GISCO
+CO,Colombia,3.8876,-73.0828,centroid,GISCO
+CP,Clipperton Island,10.2969,-109.2232,centroid,GISCO
+CR,Costa Rica,9.9453,-84.1576,centroid,GISCO
+CU,Cuba,21.6095,-78.8696,centroid,GISCO
+CV,Cape Verde,15.2116,-23.1788,centroid,GISCO
+CW,Curaçao,12.1198,-68.9064,centroid,GISCO
+CX,Christmas Island,-10.501,105.6017,centroid,GISCO
+CY,Cyprus,35.0822,33.2611,centroid,GISCO
+CZ,Czechia,49.7257,15.3523,centroid,GISCO
+DE,Germany,50.9722,10.3625,centroid,GISCO
+DJ,Djibouti,11.7273,42.5735,centroid,GISCO
+DK,Denmark,56.2266,9.3209,centroid,GISCO
+DM,Dominica,15.4209,-61.3537,centroid,GISCO
+DO,Dominican Republic,18.8858,-70.5026,centroid,GISCO
+DZ,Algeria,27.8933,2.6865,centroid,GISCO
+EC,Ecuador,-1.4504,-78.3849,centroid,GISCO
+EE,Estonia,58.661,25.8541,centroid,GISCO
+EG,Egypt,26.4819,29.7897,centroid,GISCO
+EH,Western Sahara,24.6115,-13.1671,centroid,GISCO
+EL,Greece,39.4383,22.5921,centroid,GISCO
+ER,Eritrea,15.3409,38.8814,centroid,GISCO
+ES,Spain,40.304,-3.5534,centroid,GISCO
+ET,Ethiopia,8.598,39.6306,centroid,GISCO
+FI,Finland,64.0382,26.1562,centroid,GISCO
+FJ,Fiji,-17.835,177.9493,centroid,GISCO
+FK,Falkland Islands,-51.8044,-59.4666,centroid,GISCO
+FM,Micronesia,1.1004,154.7813,centroid,GISCO
+FO,Faroes,62.0809,-6.9026,centroid,GISCO
+FR,France,46.4987,2.4952,centroid,GISCO
+GA,Gabon,-0.617,11.8039,centroid,GISCO
+GD,Grenada,12.4342,-61.4583,centroid,GISCO
+GE,Georgia,42.1713,43.4874,centroid,GISCO
+GG,Guernsey,49.4394,-2.6588,centroid,GISCO
+GH,Ghana,7.9581,-1.19,centroid,GISCO
+GI,Gibraltar,36.1328,-5.3479,centroid,GISCO
+GL,Greenland,71.9711,-41.6987,centroid,GISCO
+GM,Gambia,13.4485,-15.4312,centroid,GISCO
+GN,Guinea,10.42,-10.9092,centroid,GISCO
+GQ,Equatorial Guinea,1.578,10.4681,centroid,GISCO
+GS,South Georgia and The South Sandwich Islands,-54.4994,-36.5029,centroid,GISCO
+GT,Guatemala,15.69,-90.3603,centroid,GISCO
+GU,Guam,13.3671,144.6838,centroid,GISCO
+GW,Guinea-Bissau,12.0518,-14.9228,centroid,GISCO
+XXY,Essequibo,5.137,-59.4834,centroid,GISCO
+HK,Hong Kong,22.3628,114.1126,centroid,GISCO
+HM,Heard Island and Mcdonald Islands,-53.0394,72.592,centroid,GISCO
+HN,Honduras,14.8342,-86.6084,centroid,GISCO
+HR,Croatia,44.4089,15.6876,representative_point,GISCO
+HT,Haiti,18.8769,-72.6293,centroid,GISCO
+HU,Hungary,47.1517,19.3974,centroid,GISCO
+ID,Indonesia,-0.2117,114.0241,centroid,GISCO
+IE,Ireland,53.1584,-8.128,centroid,GISCO
+IL,Israel,31.3265,34.9668,centroid,GISCO
+IM,Isle of Man,54.262,-4.5144,centroid,GISCO
+IN,India,22.0897,79.3732,centroid,GISCO
+IQ,Iraq,32.9798,43.7798,centroid,GISCO
+IR,Iran,32.378,54.3781,centroid,GISCO
+IS,Iceland,64.9579,-18.6287,centroid,GISCO
+PG,Papua New Guinea,-6.6141,144.2447,centroid,GISCO
+PH,Philippines,15.9619,121.412,centroid,GISCO
+PK,Pakistan,29.2915,68.753,centroid,GISCO
+PL,Poland,52.0663,19.4076,centroid,GISCO
+PM,Saint Pierre and Miquelon,46.7787,-56.1715,centroid,GISCO
+PN,Pitcairn Islands,-24.6731,-124.7099,centroid,GISCO
+PR,Puerto Rico,18.2084,-66.5127,centroid,GISCO
+PS,Palestine,31.9531,35.2763,centroid,GISCO
+PT,Portugal,39.6405,-7.9594,centroid,GISCO
+PW,Palau,2.9453,131.8444,centroid,GISCO
+KG,Kyrgyzstan,41.4425,74.4941,centroid,GISCO
+KH,Cambodia,12.7141,104.9184,centroid,GISCO
+KI,Kiribati,0.1949,-176.4783,centroid,GISCO
+KM,Comoros,-11.7378,43.305,centroid,GISCO
+KN,Saint Kitts and Nevis,17.3408,-62.7678,centroid,GISCO
+KP,North Korea,40.1347,127.1664,centroid,GISCO
+KR,South Korea,36.3353,127.7835,centroid,GISCO
+KW,Kuwait,29.3272,47.576,centroid,GISCO
+KY,Cayman Islands,19.6633,-80.0729,centroid,GISCO
+KZ,Kazakhstan,47.8796,67.2357,centroid,GISCO
+LA,Laos,18.424,103.8095,centroid,GISCO
+LB,Lebanon,33.9105,35.873,centroid,GISCO
+LC,Saint Lucia,13.8871,-60.9737,centroid,GISCO
+LI,Liechtenstein,47.1541,9.5495,centroid,GISCO
+LK,Sri Lanka,7.644,80.6913,centroid,GISCO
+LR,Liberia,6.4402,-9.3204,centroid,GISCO
+LS,Lesotho,-29.5784,28.2405,centroid,GISCO
+LT,Lithuania,55.3232,23.9369,centroid,GISCO
+LU,Luxembourg,49.7664,6.0906,centroid,GISCO
+LV,Latvia,56.8346,24.9305,centroid,GISCO
+LY,Libya,26.9177,18.0532,centroid,GISCO
+MA,Morocco,31.7715,-6.3159,centroid,GISCO
+MC,Monaco,43.7375,7.4284,centroid,GISCO
+MD,Moldova,47.199,28.4616,centroid,GISCO
+ME,Montenegro,42.7624,19.2777,centroid,GISCO
+MG,Madagascar,-19.29,46.7172,centroid,GISCO
+MH,Marshall Islands,7.0669,171.1889,centroid,GISCO
+MK,North Macedonia,41.5911,21.7084,centroid,GISCO
+ML,Mali,17.2477,-3.5487,centroid,GISCO
+MM,Myanmar/Burma,20.9633,96.526,centroid,GISCO
+MN,Mongolia,46.6987,103.1088,centroid,GISCO
+MO,Macau,22.2129,113.5433,centroid,GISCO
+MP,Northern Mariana Islands,17.3007,145.822,centroid,GISCO
+MR,Mauritania,20.1871,-10.3483,centroid,GISCO
+MS,Montserrat,16.7463,-62.1783,centroid,GISCO
+MT,Malta,35.8767,14.458,centroid,GISCO
+MU,Mauritius,-20.3149,57.5681,centroid,GISCO
+MV,Maldives,0.2831,73.0651,centroid,GISCO
+MW,Malawi,-13.1711,34.2912,centroid,GISCO
+MX,Mexico,23.7155,-102.3839,centroid,GISCO
+MY,Malaysia,3.6094,114.7246,centroid,GISCO
+MZ,Mozambique,-17.1208,35.5925,centroid,GISCO
+NA,Namibia,-22.0321,17.2081,centroid,GISCO
+NC,New Caledonia,-21.2618,165.3555,centroid,GISCO
+NE,Niger,17.352,9.3743,centroid,GISCO
+NF,Norfolk Island,-29.072,167.9637,centroid,GISCO
+NG,Nigeria,9.5662,8.0804,centroid,GISCO
+NI,Nicaragua,12.8395,-85.0252,centroid,GISCO
+NL,Netherlands,52.2635,5.6084,centroid,GISCO
+NO,Norway,63.7828,10.988,representative_point,GISCO
+NP,Nepal,28.2481,83.9589,centroid,GISCO
+NR,Naoero,-0.5279,166.9343,centroid,GISCO
+NU,Niue,-19.0441,-169.8731,centroid,GISCO
+NZ,New Zealand,-43.9083,170.5439,centroid,GISCO
+OM,Oman,20.5371,56.0865,centroid,GISCO
+PA,Panama,8.5172,-80.0854,centroid,GISCO
+PE,Peru,-9.0969,-74.3786,centroid,GISCO
+PF,French Polynesia,-8.8644,-140.1869,centroid,GISCO
+BZ,Belize,17.552,-88.6764,centroid,GISCO
+XXW,Belize/Guatemala,16.5525,-88.7224,centroid,GISCO
+XXT,Sapodilla Cayes,16.1408,-88.2489,centroid,GISCO
+GY,Guyana,3.7595,-58.0833,representative_point,GISCO
+PY,Paraguay,-23.194,-58.4142,centroid,GISCO
+QA,Qatar,25.2893,51.1921,centroid,GISCO
+RO,Romania,45.8009,24.9926,centroid,GISCO
+RS,Serbia,43.998,20.8348,centroid,GISCO
+RU,Russian Federation,59.4697,97.2645,centroid,GISCO
+RW,Rwanda,-1.9801,29.916,centroid,GISCO
+SA,Saudi Arabia,23.9771,44.6283,centroid,GISCO
+SB,Solomon Islands,-8.3257,157.4022,centroid,GISCO
+SC,Seychelles,-4.6843,55.4008,centroid,GISCO
+SD,Sudan,15.9356,29.944,centroid,GISCO
+SE,Sweden,62.1854,16.5427,centroid,GISCO
+SG,Singapore,1.3549,103.7997,centroid,GISCO
+SH,"Saint Helena, Ascension and Tristan Da Cunha",-7.9411,-14.3747,centroid,GISCO
+SI,Slovenia,46.1218,14.8242,centroid,GISCO
+SJ,Svalbard and Jan Mayen,78.4893,16.7599,centroid,GISCO
+SK,Slovakia,48.7018,19.487,centroid,GISCO
+SL,Sierra Leone,8.5406,-11.7899,centroid,GISCO
+SM,San Marino,43.9529,12.4334,centroid,GISCO
+SN,Senegal,14.3515,-14.4592,centroid,GISCO
+SO,Somalia,5.2577,46.7882,representative_point,GISCO
+SR,Suriname,4.1376,-55.9085,centroid,GISCO
+SS,South Sudan,7.277,30.3386,centroid,GISCO
+ST,São Tomé and Príncipe,1.5133,7.4294,centroid,GISCO
+SV,El Salvador,13.7341,-88.8785,centroid,GISCO
+SX,Sint-Maarten,18.0416,-63.0651,centroid,GISCO
+SY,Syria,34.9764,38.481,centroid,GISCO
+SZ,Eswatini,-26.5942,31.5254,centroid,GISCO
+TC,Turks and Caicos Islands,21.3724,-71.0891,centroid,GISCO
+TD,Chad,15.2602,18.6674,centroid,GISCO
+TF,French Southern and Antarctic Lands,-49.3251,69.4767,centroid,GISCO
+TG,Togo,8.5801,0.9683,centroid,GISCO
+TH,Thailand,15.0121,101.0224,centroid,GISCO
+TJ,Tajikistan,38.5317,71.0162,centroid,GISCO
+TK,Tokelau,-8.5493,-172.5033,centroid,GISCO
+TL,Timor-Leste,-8.7993,125.9304,centroid,GISCO
+TM,Turkmenistan,39.0644,59.4286,centroid,GISCO
+TN,Tunisia,34.0702,9.5754,centroid,GISCO
+TO,Tonga,-15.9798,-173.8343,centroid,GISCO
+TR,Türkiye,38.9479,35.3873,centroid,GISCO
+TT,Trinidad and Tobago,10.4344,-61.2633,centroid,GISCO
+TV,Tuvalu,-5.6735,176.1148,centroid,GISCO
+TZ,United Republic of Tanzania,-6.2312,34.788,centroid,GISCO
+UA,Ukraine,48.9284,31.4168,centroid,GISCO
+UG,Uganda,1.2769,32.4003,centroid,GISCO
+UK,United Kingdom,53.8143,-2.536,centroid,GISCO
+UM,United States Minor Outlying Islands,5.8906,-162.0018,centroid,GISCO
+US,United States,38.9033,-98.9219,centroid,GISCO
+UY,Uruguay,-32.7783,-56.021,centroid,GISCO
+UZ,Uzbekistan,41.6822,63.2108,centroid,GISCO
+VA,Vatican City,41.9119,12.536,centroid,GISCO
+VC,Saint Vincent and The Grenadines,12.8388,-61.1948,centroid,GISCO
+VE,Venezuela,7.1079,-66.1733,centroid,GISCO
+VG,British Virgin Islands,18.4099,-64.5731,centroid,GISCO
+VI,Us Virgin Islands,18.3657,-64.8891,centroid,GISCO
+VN,Viet nam,15.5711,108.0259,representative_point,GISCO
+VU,Vanuatu,-15.2447,166.8712,centroid,GISCO
+WF,Wallis and Futuna,-13.3334,-176.153,centroid,GISCO
+WS,Samoa,-13.618,-172.4238,centroid,GISCO
+XA,Paracel Islands,16.4479,111.5069,centroid,GISCO
+XB,Spratly Islands,8.0758,113.2269,centroid,GISCO
+XC,Aksai Chin,35.0362,79.1302,centroid,GISCO
+XD,Arunachal Pradesh,28.1043,94.3679,centroid,GISCO
+XE,China/India,32.8815,79.3168,centroid,GISCO
+XF,Hala'Ib Triangle,22.3794,35.4988,centroid,GISCO
+XG,Ilemi Triangle,4.7405,35.0713,centroid,GISCO
+XH,Jammu Kashmir,34.5338,75.8114,centroid,GISCO
+XI,Kuril Islands,45.144,147.8263,centroid,GISCO
+XJ,,37.2384,131.8779,centroid,GISCO
+XJL,No mans land,31.7733,35.016,centroid,GISCO
+XL,Navassa Island,18.4018,-75.033,centroid,GISCO
+XM,Scarborough Reef,15.0847,117.7063,centroid,GISCO
+XN,Senkaku Islands,25.7726,123.5141,centroid,GISCO
+XO,Bassas Da India,-11.5164,47.3772,centroid,GISCO
+XU,Abyei,9.759,28.4206,centroid,GISCO
+XV,Bir Tawil (Disputed Territory),21.8914,33.6586,centroid,GISCO
+XXR,Equatorial Guinea/Gabon (disputed territory) ,1.7683,11.3603,centroid,GISCO
+XXS,Chagos Islands (disputed territory),-7.2847,72.3827,centroid,GISCO
+YE,Yemen,15.9303,47.544,centroid,GISCO
+ZA,South Africa,-28.8704,25.1444,centroid,GISCO
+ZM,Zambia,-13.4233,27.8029,centroid,GISCO
+ZW,Zimbabwe,-18.9832,29.8745,centroid,GISCO
+TW,Taiwan,23.7453,120.9607,centroid,Natural Earth
+XK,Kosovo,42.569,20.8726,centroid,Natural Earth
+CN_X_HK,China,35.6608,103.6521,alias_of_CN,GISCO

@@ -6,6 +6,8 @@ __pycache__/
 .env
 data/raw/unlocode/
 data/raw/wpi/
+data/raw/gisco/
+data/raw/naturalearth/
 .DS_Store
 Thumbs.db
 .claude/settings.local.json

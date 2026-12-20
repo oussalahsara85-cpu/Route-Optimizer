@@ -16,7 +16,7 @@ Ogni fase termina con un commit su GitHub (vedi "Flusso di lavoro Git" nel READM
 - [ ] Dizionario dati in `docs/data_dictionary.md`
 - [x] Divisione dei 3 porti raggruppati in sedi singole (`src/split_grouped_ports.py`, quote stimate)
 - [x] Coordinate dei porti (`src/build_port_coordinates.py`, 99,4% dei volumi coperti)
-- [ ] Coordinate dei paesi (centroidi)
+- [x] Punti di riferimento dei paesi (`src/build_country_centroids.py`)
 - [ ] Controlli di qualità: valori mancanti, zeri, aggregati da escludere
 
 ## Fase 2 – Analisi (solo con dati disponibili)
@@ -30,6 +30,7 @@ Ogni fase termina con un commit su GitHub (vedi "Flusso di lavoro Git" nel READM
 ## Fase 3 – Mappe Kepler.gl
 - [ ] Layer archi (flussi tra paesi) con spessore proporzionale alle tonnellate
 - [ ] Layer punti (porti) con dimensione proporzionale ai volumi
+- [ ] Flussi "a fascio" per i porti divisi (Anversa/Zeebrugge, Le Havre/Rouen, Vlissingen/Terneuzen): due linee separate, ciascuna con spessore proporzionale alla quota stimata, che partono dalle due sedi e si uniscono in un unico filone fino al paese di destinazione
 - [ ] Filtri interattivi (anno, direzione, tipo)
 - [ ] Export `maps/route_map.html` e config JSON
 

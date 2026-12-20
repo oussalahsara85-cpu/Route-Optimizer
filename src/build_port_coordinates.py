@@ -8,7 +8,8 @@ Output: data/processed/port_coordinates.csv  (una riga per porto, con la fonte d
 Ordine delle fonti per ogni porto:
   1. World Port Index (NGA, copia di datahub.io): copre quasi tutti i porti commerciali.
   2. UN/LOCODE (UNECE, copia di datahub.io): coordinate in gradi e minuti, precisione ~1-2 km.
-  3. Posizione del luogo da OpenStreetMap (OSM_PLACES) per i porti piccoli restanti, approssimata.
+  3. EMODnet (EMODNET_PORTS): posizione del porto dal dataset GISCO di Eurostat, per i porti piccoli assenti da 1 e 2.
+  4. Posizione del luogo da OpenStreetMap (OSM_PLACES) per i porti piccoli restanti, approssimata.
 Uso:  python src/build_port_coordinates.py
 """
 from pathlib import Path
@@ -24,50 +25,56 @@ OUT = ROOT / "data" / "processed" / "port_coordinates.csv"
 WPI_URL = "https://raw.githubusercontent.com/datasets/world-port-index/main/data/ports.csv"
 LOCODE_URL = "https://raw.githubusercontent.com/datasets/un-locode/main/data/code-list.csv"
 
+# Porti assenti da WPI e UN/LOCODE per cui EMODnet (Human Activities, livello `portlocations`, costruito sul
+# dataset GISCO di Eurostat) ha un punto sul porto, verificato a mano contro il punto di OpenStreetMap.
+# Chiave = codice porto Eurostat senza prefisso paese; valore = (lat, lon, fonte indicata da EMODnet).
+EMODNET_PORTS = {
+    "DENRD": (53.700500, 7.165894, "GISCO"),            # Norderney
+    "FI002": (60.436514, 26.885793, "Port of HaminaKotka"),  # HaminaKotka (Mussalo; include anche Hamina)
+    "DKAVE": (55.601074, 12.482910, "GISCO"),           # Avedøreværkets Havn
+    "DKTHR": (54.658000, 11.352426, "Tunnel Harbour Rødbyhavn"),  # Tunnel Port Rødby
+    "GRPTR": (37.499878, 23.450684, "GISCO"),           # Poros Troizinias
+    "GRSKO": (39.124512, 23.729492, "GISCO"),           # Skopelos
+    "DEBSK": (54.421326, 11.189087, "GISCO"),  # Burgstaaken/Fehmarn
+    "DEDAG": (54.730103, 8.688110, "GISCO"),  # Dagebüll
+    "DEGRD": (54.099915, 13.383728, "GISCO"),  # Greifswald
+    "DELIS": (55.018127, 8.440491, "GISCO"),  # List/Sylt
+    "DEWED": (53.570679, 9.693726, "GISCO"),  # Wedel-Schulau
+    "DKAIT": (55.659710, 11.079476, "Inter Terminals Nordics"),  # Asnæs Inter Terminal
+    "DKASV": (55.665527, 11.084473, "GISCO"),  # Asnæsværkets Havn
+    "DKEIT": (55.022000, 9.441204, "Inter Terminals Nordics"),  # Ensted Inter Terminal
+    "DKGED": (54.572327, 11.926880, "GISCO"),  # Gedser
+    "DKROR": (57.065674, 9.971924, "GISCO"),  # Aalborg Portland (Cementfabrikken Rordal)
+    "DKSTG": (55.213074, 11.243713, "GISCO"),  # Stigsnæsværkets Havn
+    "DKSTT": (55.666504, 11.092529, "GISCO"),  # Statoil-Havnen
+    "DKSVV": (55.960693, 12.004272, "GISCO"),  # Frederiskværk Havn (Frederiksværk Stålvalseværk)
+    "DKTYB": (56.697083, 8.218323, "GISCO"),  # Thyborøn
+    "ESMJB": (28.050000, -14.333333, "UN/LOCODE"),  # Morro Jable
+    "ESQFU": (28.741500, -13.863000, "Marine Traffic"),  # Corralejo
+    "GRKLS": (34.928345, 24.801708, "GISCO"),  # Kaloi Limenes Rethymnou
+    "GRPKE": (38.147705, 20.787109, "GISCO"),  # Poros Kefallinias
+    "GRRAF": (38.017700, 24.017700, "GISCO"),  # Rafina
+    "GRRIO": (38.312683, 21.779907, "GISCO"),  # Rio
+    "GRSUD": (35.489685, 24.064880, "GISCO"),  # Souda Bay
+    "GRTSO": (40.781494, 24.711304, "GISCO"),  # Thasos
+    "IEDDK": (54.007690, -6.387695, "GISCO"),  # Dundalk
+    "IEDUB": (53.347840, -6.223930, "GISCO"),  # Dublin
+    "IEKLN": (51.701477, -8.517700, "GISCO"),  # Kinsale
+    "IEROS": (52.255493, -6.338623, "GISCO"),  # Rosslare Harbour
+    "REPDG": (-20.935931, 55.282345, "GISCO"),  # Port Réunion (ex Pointe-des-Galets) (Réunion)
+    "SEKAX": (65.852905, 23.133118, "GISCO"),  # Kalix
+}
+
 # Porti piccoli assenti da WPI e UN/LOCODE: posizione del luogo (paese, isola o impianto) trovata su
 # OpenStreetMap con Nominatim e controllata a mano. Sono APPROSSIMAZIONI: il punto è il centro abitato
 # o l'impianto, non il molo. Dati (c) OpenStreetMap contributors, licenza ODbL.
 # Chiave = codice porto Eurostat senza prefisso paese; valore = (lat, lon, luogo cercato).
 OSM_PLACES = {
     "DE017": (54.7174, 8.4958, "Föhr"),
-    "DEBSK": (54.425, 11.1939, "Burgstaaken"),
-    "DEDAG": (54.7307, 8.7131, "Dagebüll"),
-    "DEGRD": (54.0958, 13.3815, "Greifswald"),
-    "DELIS": (55.0171, 8.4357, "List auf Sylt"),
-    "DENRD": (53.7124, 7.234, "Norderney"),
-    "DEWED": (53.581, 9.7039, "Wedel"),
-    "DKAIT": (55.6621, 11.0792, "Asnæsværket"),
     "DKARH": (55.6314, 12.4602, "Avedøre"),
-    "DKASV": (55.6621, 11.0792, "Asnæsværket"),
-    "DKAVE": (55.6314, 12.4602, "Avedøre"),
-    "DKEIT": (55.0219, 9.4408, "Enstedværket"),
-    "DKGED": (54.577, 11.9314, "Gedser"),
-    "DKROR": (57.063, 9.9792, "Rørdal"),
-    "DKSTG": (55.2113, 11.272, "Stigsnæs"),
-    "DKSTT": (55.6834, 11.0994, "Kalundborg"),
-    "DKSVV": (55.9719, 12.0174, "Frederiksværk"),
-    "DKTHR": (54.6941, 11.3902, "Rødby"),
-    "DKTYB": (56.6981, 8.2118, "Thyborøn"),
-    "ESMJB": (28.0502, -14.3522, "Morro Jable"),
-    "ESQFU": (28.7401, -13.8694, "Corralejo"),
     "ESQLY": (28.8632, -13.8299, "Playa Blanca"),
-    "FI002": (60.4673, 26.9459, "Kotka"),
-    "GRKLS": (34.9318, 24.8019, "Kaloi Limenes"),
-    "GRPKE": (38.1524, 20.7733, "Poros (Cefalonia)"),
-    "GRPTR": (37.5269, 23.4752, "Poros"),
-    "GRRAF": (38.0204, 24.0073, "Rafina"),
-    "GRRIO": (38.3019, 21.7826, "Rio"),
-    "GRSKO": (39.1402, 23.6814, "Skopelos"),
-    "GRSUD": (35.4871, 24.0659, "Souda"),
-    "GRTSO": (40.7782, 24.7059, "Thasos"),
-    "IEDDK": (54.0046, -6.4009, "Dundalk"),
-    "IEDUB": (53.3471, -6.219, "Alexandra Basin, Dublin Port"),
-    "IEKLN": (51.7057, -8.523, "Kinsale"),
-    "IEROS": (52.2497, -6.3401, "Rosslare Harbour"),
     "IT004": (38.4693, 14.9565, "Lipari"),
-    "ITFAL": (43.6207, 13.3844, "Falconara Marittima"),
-    "REPDG": (-20.9355, 55.2917, "Le Port"),
-    "SEKAX": (65.8589, 23.1403, "Kalix"),
+    "ITFAL": (43.6391, 13.3789, "Raffineria API, Falconara Marittima"),  # terminali in mare non localizzati
 }
 
 LOCODE_COORD = (r"(?P<lat_d>\d{2})(?P<lat_m>\d{2})(?P<lat_h>[NS]) "
@@ -123,6 +130,9 @@ def find_coordinates(ports: pd.DataFrame) -> pd.DataFrame:
     rows = []
     for port in ports.itertuples():
         found = lookup(port.port_locode)
+        if found is None and port.port_locode in EMODNET_PORTS:
+            lat, lon, origin = EMODNET_PORTS[port.port_locode]
+            found = (lat, lon, f"emodnet ({origin})")
         if found is None and port.port_locode in OSM_PLACES:
             lat, lon, place = OSM_PLACES[port.port_locode]
             found = (lat, lon, f"openstreetmap ({place})")
