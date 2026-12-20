@@ -14,7 +14,9 @@ Ogni fase termina con un commit su GitHub (vedi "Flusso di lavoro Git" nel READM
 - [x] `data/raw/eurostat/road_flows.csv` (flussi stradali tra paesi)
 - [x] `data/raw/eurostat/port_flows.csv` (flussi porto → paese partner)
 - [ ] Dizionario dati in `docs/data_dictionary.md`
-- [ ] Coordinate dei paesi (centroidi) e dei porti (UN/LOCODE)
+- [x] Divisione dei 3 porti raggruppati in sedi singole (`src/split_grouped_ports.py`, quote stimate)
+- [x] Coordinate dei porti (`src/build_port_coordinates.py`, 99,4% dei volumi coperti)
+- [ ] Coordinate dei paesi (centroidi)
 - [ ] Controlli di qualità: valori mancanti, zeri, aggregati da escludere
 
 ## Fase 2 – Analisi (solo con dati disponibili)

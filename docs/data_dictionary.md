@@ -33,6 +33,48 @@ Merci dei porti principali. Tabelle `mar_go_am_<paese>`, tutti i tipi di carico 
 | `partner_kind` | `country` = paese; `subregion` = sotto-area di un paese (es. `US_3`); `total` = totale di tutti i partner; `unknown` = non noto |
 | `thousand_tonnes` | Migliaia di tonnellate |
 
+## data/processed/port_flows_clean.csv
+Come `port_flows.csv`, ma con i tre "porti" raggruppati da Eurostat sostituiti dalle sedi singole.
+Creato da `src/split_grouped_ports.py`. Ha le stesse colonne di `port_flows.csv` più tre:
+
+| Colonna | Descrizione |
+|---|---|
+| `split_method` | `estimated_from_last_separate_year` per le righe divise, vuoto per tutte le altre |
+| `share` | Quota della sede sul totale del gruppo (0–1), per quella direzione |
+| `share_year` | Anno da cui è presa la quota |
+
+| Gruppo Eurostat | Sedi | Anno delle quote |
+|---|---|---|
+| Antwerp-Bruges | Antwerpen, Zeebrugge | 2021 |
+| HAROPA | Le Havre, Rouen | 2021 |
+| Zeeland Seaports | Vlissingen, Terneuzen | 2010 (dato vecchio, poco affidabile) |
+
+- Eurostat pubblicava le sedi separate fino a quell'anno. Da allora dà un solo totale.
+- Le quote sono **stime** e variano per direzione: per esempio Rouen pesa il 16% nelle entrate ma il 45% nelle uscite (cereali).
+- Ipotesi: dentro ogni direzione, la composizione per paese partner è la stessa per tutte le sedi.
+- Le sedi sommano esattamente al totale del gruppo (controllato dallo script).
+- Le autorità portuali (Antwerp-Bruges, HAROPA, North Sea Port) non pubblicano i volumi per sede nei documenti consultati, quindi non è stato possibile usarle.
+
+## data/processed/port_coordinates.csv
+Posizione dei porti singoli di `port_flows_clean.csv`, creata da `src/build_port_coordinates.py`. Una riga per porto.
+
+| Colonna | Descrizione |
+|---|---|
+| `port` | Codice Eurostat del porto (chiave per unire a `port_flows.csv`) |
+| `port_locode` | Codice UN/LOCODE |
+| `port_name` | Nome del porto |
+| `country` | Paese del porto |
+| `lat`, `lon` | Latitudine e longitudine in gradi decimali (vuote per 3 porti su 480) |
+| `coord_source` | `world_port_index`, `unlocode` oppure `openstreetmap (<luogo>)` |
+
+Fonti: World Port Index (NGA, copia di datahub.io), UN/LOCODE (UNECE, copia di datahub.io) e, per i porti piccoli
+rimasti, OpenStreetMap (Nominatim). Le coordinate coprono il 99,4% dei volumi del 2025.
+- Le coordinate UN/LOCODE sono approssimate (~1–2 km).
+- Le 39 coordinate `openstreetmap` indicano il centro abitato, l'isola o l'impianto del porto, non il molo. Precisione: qualche km.
+- Le sei sedi dei gruppi divisi (Antwerpen, Zeebrugge, Le Havre, Rouen, Vlissingen, Terneuzen) hanno la posizione del World Port Index.
+- Senza coordinate restano 3 voci, da escludere dalle mappe: la voce riservata dell'Estonia, "Greece (ship to ship transfer)"
+  (aggregati senza posizione) e Stavros Chalkidikis (due località possibili, volume di 25 mila tonnellate).
+
 ## Attenzione quando si somma
 - Le righe `partner_kind = total` sono già la somma degli altri partner. Non sommarle insieme ai singoli partner.
 - Le `subregion` sono parte del loro paese: non sommarle insieme alla riga del paese.

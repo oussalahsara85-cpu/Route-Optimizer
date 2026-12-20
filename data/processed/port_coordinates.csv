@@ -1,0 +1,481 @@
+port,port_locode,port_name,country,lat,lon,coord_source
+BE_0BEANR,BEANR,Antwerpen (Antwerp),BE,51.2167,4.4,world_port_index
+BE_0BEGNE,BEGNE,Gent (Ghent),BE,51.0667,3.7333,world_port_index
+BE_0BEOST,BEOST,Oostende (Ostend),BE,51.2333,2.9167,world_port_index
+BE_0BEZEE,BEZEE,Zeebrugge,BE,51.3333,3.2,world_port_index
+BG_0BGBOJ,BGBOJ,Burgas,BG,42.4833,27.4833,world_port_index
+BG_0BGVAR,BGVAR,Varna,BG,43.1833,27.9667,world_port_index
+CY_0CYDHK,CYDHK,Dekeleia,CY,34.9667,33.7167,world_port_index
+CY_0CYLCA,CYLCA,Larnaka,CY,34.9167,33.65,world_port_index
+CY_0CYLMS,CYLMS,Lemesos,CY,34.6489,33.0197,world_port_index
+CY_0CYZYY,CYZYY,Zygi,CY,34.7333,33.3333,unlocode
+DE_1DE017,DE017,Föhr,DE,54.7174,8.4958,openstreetmap (Föhr)
+DE_1DE76Y,DE76Y,Esens,DE,53.65,7.6,unlocode
+DE_1DEAGE,DEAGE,Wangerooge,DE,53.8,7.9,unlocode
+DE_1DEBKE,DEBKE,Brake,DE,53.3333,8.4833,world_port_index
+DE_1DEBMK,DEBMK,Borkum,DE,53.5833,6.6667,unlocode
+DE_1DEBMR,DEBMR,Baltrum,DE,53.7333,7.3667,unlocode
+DE_1DEBRB,DEBRB,Brunsbüttel,DE,53.9,9.15,world_port_index
+DE_1DEBRE,DEBRE,Bremen,DE,53.1333,8.7667,world_port_index
+DE_1DEBRV,DEBRV,Bremerhaven,DE,53.5333,8.5833,world_port_index
+DE_1DEBUM,DEBUM,Büsum,DE,54.1333,8.8667,world_port_index
+DE_1DECUX,DECUX,Cuxhaven,DE,53.8667,8.7167,world_port_index
+DE_1DEDAG,DEDAG,Dagebüll,DE,54.7307,8.7131,openstreetmap (Dagebüll)
+DE_1DEEME,DEEME,Emden,DE,53.3333,7.1833,world_port_index
+DE_1DEGLU,DEGLU,Glückstadt,DE,53.7833,9.4167,world_port_index
+DE_1DEGXR,DEGXR,Gröde,DE,54.6333,8.7167,unlocode
+DE_1DEHAM,DEHAM,Hamburg,DE,53.55,9.9333,world_port_index
+DE_1DEHGL,DEHGL,Helgoland,DE,54.1724,7.8957,world_port_index
+DE_1DEHUS,DEHUS,Husum,DE,54.4833,9.05,world_port_index
+DE_1DEIAM,DEIAM,Amrum,DE,54.65,8.35,unlocode
+DE_1DEJUI,DEJUI,Juist,DE,53.6833,7.0,unlocode
+DE_1DELEE,DELEE,Leer,DE,53.2333,7.45,world_port_index
+DE_1DELGO,DELGO,Langeoog,DE,53.75,7.4833,unlocode
+DE_1DELIS,DELIS,List/Sylt,DE,55.0171,8.4357,openstreetmap (List auf Sylt)
+DE_1DENES,DENES,Nessmersiel,DE,53.6667,7.35,unlocode
+DE_1DENHA,DENHA,Nordenham,DE,53.4833,8.4833,world_port_index
+DE_1DENHS,DENHS,Neuharlingersiel,DE,53.7,7.7,unlocode
+DE_1DENOE,DENOE,Norddeich,DE,53.6167,7.15,unlocode
+DE_1DENOR,DENOR,Nordstrand,DE,54.5,8.8833,unlocode
+DE_1DENRD,DENRD,Norderney,DE,53.7124,7.234,openstreetmap (Norderney)
+DE_1DEOLO,DEOLO,Oldenburg,DE,53.1167,8.2167,world_port_index
+DE_1DEPAP,DEPAP,Papenburg,DE,53.1,7.3833,world_port_index
+DE_1DEPEL,DEPEL,Pellworm,DE,54.5167,8.6333,unlocode
+DE_1DESPI,DESPI,Spieckeroog,DE,53.7667,7.7,unlocode
+DE_1DESTA,DESTA,Stade,DE,53.6,9.4833,unlocode
+DE_1DEWIF,DEWIF,Wischhafen,DE,53.7833,9.3167,unlocode
+DE_1DEWMD,DEWMD,Wittmund,DE,53.5667,7.7833,unlocode
+DE_1DEWVN,DEWVN,Wilhelmshaven,DE,53.5333,8.1667,world_port_index
+DE_2DEBSK,DEBSK,Burgstaaken/Fehmarn,DE,54.425,11.1939,openstreetmap (Burgstaaken)
+DE_2DEFLF,DEFLF,Flensburg,DE,54.8,9.4333,world_port_index
+DE_2DEGRD,DEGRD,Greifswald,DE,54.0958,13.3815,openstreetmap (Greifswald)
+DE_2DEHHF,DEHHF,Heiligenhafen,DE,54.3667,10.9833,world_port_index
+DE_2DEKEL,DEKEL,Kiel,DE,54.3167,10.1333,world_port_index
+DE_2DELBC,DELBC,Lübeck,DE,53.8833,10.7,world_port_index
+DE_2DENHO,DENHO,Neustadt/Holstein,DE,54.1,10.8167,unlocode
+DE_2DEREN,DEREN,Rendsburg,DE,54.3,9.6833,world_port_index
+DE_2DERSK,DERSK,Rostock,DE,54.1,12.1333,world_port_index
+DE_2DESAS,DESAS,Sassnitz,DE,54.5167,13.65,world_port_index
+DE_2DESTL,DESTL,Stralsund,DE,54.3167,13.1,world_port_index
+DE_2DEUCK,DEUCK,Ueckermünde,DE,53.7333,14.05,unlocode
+DE_2DEWIS,DEWIS,Wismar,DE,53.9,11.4667,world_port_index
+DE_2DEWOL,DEWOL,Wolgast,DE,54.05,13.7833,world_port_index
+DE_3DEBWE,DEBWE,Braunschweig,DE,52.2667,10.5,unlocode
+DE_3DELBM,DELBM,Lubmin,DE,54.1333,13.6,unlocode
+DE_3DEVIW,DEVIW,Vierow,DE,54.3,13.7833,unlocode
+DK_0DKAAB,DKAAB,Aabenraa,DK,55.05,9.4333,world_port_index
+DK_0DKAAL,DKAAL,Aalborg,DK,57.05,9.9333,world_port_index
+DK_0DKAAR,DKAAR,Århus,DK,56.15,10.2167,world_port_index
+DK_0DKAIT,DKAIT,Asnæs Inter Terminal,DK,55.6621,11.0792,openstreetmap (Asnæsværket)
+DK_0DKASV,DKASV,Asnæsværkets Havn,DK,55.6621,11.0792,openstreetmap (Asnæsværket)
+DK_0DKAVE,DKAVE,Avedøreværkets Havn,DK,55.6314,12.4602,openstreetmap (Avedøre)
+DK_0DKCPH,DKCPH,Københavns Havn,DK,55.7,12.6167,world_port_index
+DK_0DKEBJ,DKEBJ,Esbjerg,DK,55.4667,8.45,world_port_index
+DK_0DKEIT,DKEIT,Ensted Inter Terminal,DK,55.0219,9.4408,openstreetmap (Enstedværket)
+DK_0DKFDH,DKFDH,Frederikshavn,DK,57.4333,10.55,world_port_index
+DK_0DKFRC,DKFRC,Fredericia (Og Shell-Havnen),DK,55.5667,9.7667,world_port_index
+DK_0DKGED,DKGED,Gedser,DK,54.577,11.9314,openstreetmap (Gedser)
+DK_0DKGFH,DKGFH,Gulfhavnen,DK,55.2,11.2667,world_port_index
+DK_0DKGRE,DKGRE,Grenå,DK,56.4167,10.9333,world_port_index
+DK_0DKHIR,DKHIR,Hirtshals,DK,57.6,9.9667,world_port_index
+DK_0DKHLS,DKHLS,Helsingør (Elsinore),DK,56.0333,12.6167,world_port_index
+DK_0DKKOG,DKKOG,Køge,DK,55.45,12.2,world_port_index
+DK_0DKKOL,DKKOL,Kolding,DK,55.4833,9.5,world_port_index
+DK_0DKODE,DKODE,Odense,DK,55.4167,10.3833,world_port_index
+DK_0DKRAN,DKRAN,Randers,DK,56.4667,10.05,world_port_index
+DK_0DKRNN,DKRNN,Rønne,DK,55.1,14.7,world_port_index
+DK_0DKROF,DKROF,Rødby (Færgehavn),DK,54.65,11.35,world_port_index
+DK_0DKROR,DKROR,Aalborg Portland (Cementfabrikken Rordal),DK,57.063,9.9792,openstreetmap (Rørdal)
+DK_0DKSIT,DKSIT,Stigsnaes Inter Terminal,DK,55.2,11.25,world_port_index
+DK_0DKSSV,DKSSV,Studstrupværkets Havn,DK,56.25,10.35,world_port_index
+DK_0DKSTG,DKSTG,Stigsnæsværkets Havn,DK,55.2113,11.272,openstreetmap (Stigsnæs)
+DK_0DKSTT,DKSTT,Statoil-Havnen,DK,55.6834,11.0994,openstreetmap (Kalundborg)
+DK_0DKSVV,DKSVV,Frederiskværk Havn (Frederiksværk Stålvalseværk),DK,55.9719,12.0174,openstreetmap (Frederiksværk)
+DK_0DKTHR,DKTHR,Tunnel Port Rødby,DK,54.6941,11.3902,openstreetmap (Rødby)
+DK_0DKTYB,DKTYB,Thyborøn,DK,56.6981,8.2118,openstreetmap (Thyborøn)
+DK_0DKVEJ,DKVEJ,Vejle,DK,55.7167,9.55,world_port_index
+DK_0DKVOR,DKVOR,Vordingborg Havn,DK,55.0,11.9,world_port_index
+EE_0EE88C,EE88C,Estonia (confidential data aggregated by Eurostat),EE,,,
+EL_0GR88R,GR88R,Greece (ship to ship transfer),EL,,,
+EL_0GRAEG,GRAEG,Aigina,EL,37.7333,23.4167,unlocode
+EL_0GRAGG,GRAGG,Agkistri Aiginas,EL,37.7167,23.35,unlocode
+EL_0GRAGK,GRAGK,Agiokampos Larisas,EL,39.6833,22.8833,unlocode
+EL_0GRAGN,GRAGN,Agathonisi Dodekanisou,EL,37.45,26.9667,unlocode
+EL_0GRAGT,GRAGT,Agioi Theodoroi,EL,37.9167,23.1167,unlocode
+EL_0GRAIG,GRAIG,Aigiali Amorgou,EL,36.9,25.9667,unlocode
+EL_0GRAKI,GRAKI,Agios Kirykos,EL,37.6167,26.3,unlocode
+EL_0GRAKO,GRAKO,Agios Konstantinos,EL,38.75,22.8667,unlocode
+EL_0GRALO,GRALO,Alonnisos,EL,39.15,23.8667,unlocode
+EL_0GRAMF,GRAMF,Amfilochia,EL,38.8667,21.1667,unlocode
+EL_0GRAMI,GRAMI,Ammouliani,EL,40.3333,23.9167,unlocode
+EL_0GRAMO,GRAMO,Amorgos (Katapola),EL,36.8333,25.9,unlocode
+EL_0GRANA,GRANA,"Anafi, Kyklades",EL,36.35,25.7667,unlocode
+EL_0GRANP,GRANP,Antiparos,EL,37.0333,25.0833,unlocode
+EL_0GRANT,GRANT,Antirrio,EL,38.3333,21.7667,unlocode
+EL_0GRAOK,GRAOK,Karpathos,EL,35.5,27.2333,unlocode
+EL_0GRAPE,GRAPE,Agia Pelagia,EL,36.3333,22.9833,unlocode
+EL_0GRAPL,GRAPL,Amaliapolis Magnisias,EL,39.1667,22.8833,unlocode
+EL_0GRARK,GRARK,Arkitsa Fthiotidas,EL,38.75,23.0333,unlocode
+EL_0GRARM,GRARM,Argostoli,EL,38.1833,20.5167,world_port_index
+EL_0GRARS,GRARS,Astros Arkadias,EL,37.4,22.7167,unlocode
+EL_0GRASS,GRASS,Aspropyrgos,EL,38.0667,23.5833,unlocode
+EL_0GRAST,GRAST,Astakos,EL,38.4833,21.1,world_port_index
+EL_0GRATK,GRATK,Antikyra,EL,38.3833,22.6333,unlocode
+EL_0GRAXD,GRAXD,Alexandroupolis,EL,40.8333,25.8833,world_port_index
+EL_0GRCFU,GRCFU,Kerkyra,EL,39.6167,19.9333,world_port_index
+EL_0GRCLK,GRCLK,Chalkida,EL,38.4667,23.5833,unlocode
+EL_0GRDAF,GRDAF,Dafni Agiou Orous,EL,40.2167,24.2167,unlocode
+EL_0GRDMB,GRDMB,Domvraina Voiotias,EL,38.2167,22.95,unlocode
+EL_0GRDON,GRDON,"Donousa, Kyklades",EL,37.1,25.8,unlocode
+EL_0GRDRE,GRDRE,Drepano Riou,EL,38.3333,21.85,unlocode
+EL_0GREDI,GREDI,Aidipsos,EL,38.8667,23.0333,unlocode
+EL_0GREEU,GREEU,Elefsina,EL,38.0333,23.5333,unlocode
+EL_0GRELN,GRELN,Elafonisos Lakonias,EL,36.5167,22.9833,unlocode
+EL_0GRELT,GRELT,Eleftheres,EL,40.85,24.3167,unlocode
+EL_0GRERE,GRERE,Eretria Evvoias,EL,38.4,23.8,unlocode
+EL_0GRERM,GRERM,Ermioni,EL,37.3833,23.25,unlocode
+EL_0GREYD,GREYD,Evdilos,EL,37.6333,26.1833,unlocode
+EL_0GRFNR,GRFNR,Faneromeni Salaminas,EL,37.9833,23.4167,unlocode
+EL_0GRFOL,GRFOL,Folegandros Kyklades,EL,36.6167,24.95,unlocode
+EL_0GRFOU,GRFOU,Fournoi Samou,EL,37.5,26.5,unlocode
+EL_0GRGAL,GRGAL,Galatas Troizinias,EL,37.5,23.45,unlocode
+EL_0GRGAV,GRGAV,Gavrio,EL,37.8833,24.7333,world_port_index
+EL_0GRGLO,GRGLO,Glossa Skopelou,EL,39.1667,23.6167,unlocode
+EL_0GRGLY,GRGLY,Glyfa Fthiotidas,EL,38.95,22.9667,unlocode
+EL_0GRGMA,GRGMA,Agia Marina Attikis,EL,38.1833,24.0667,unlocode
+EL_0GRGPA,GRGPA,Patra,EL,38.25,21.7333,world_port_index
+EL_0GRHAL,GRHAL,Chalki Dodekanisou,EL,36.2167,27.6,unlocode
+EL_0GRHER,GRHER,Irakleio,EL,35.35,25.15,world_port_index
+EL_0GRHYD,GRHYD,Ydra,EL,37.35,23.4667,unlocode
+EL_0GRIER,GRIER,Ierapetra Lasithiou,EL,35.0,25.7333,unlocode
+EL_0GRIGO,GRIGO,Igoumenitsa,EL,39.5,20.2667,unlocode
+EL_0GRIOS,GRIOS,Ios,EL,36.7167,25.2667,unlocode
+EL_0GRITA,GRITA,Itea,EL,38.4333,22.4167,world_port_index
+EL_0GRITM,GRITM,Isthmia,EL,37.9167,23.0,unlocode
+EL_0GRJKH,GRJKH,Chios,EL,38.3667,26.1333,world_port_index
+EL_0GRJMK,GRJMK,Mykonos,EL,37.45,25.3333,world_port_index
+EL_0GRJNX,GRJNX,Naxos,EL,37.1,25.3667,world_port_index
+EL_0GRJSH,GRJSH,Siteia,EL,35.2167,26.1333,world_port_index
+EL_0GRJSI,GRJSI,Skiathos,EL,39.1667,23.4833,unlocode
+EL_0GRJSY,GRJSY,Syros,EL,37.4333,24.95,world_port_index
+EL_0GRJTR,GRJTR,Thira,EL,36.4167,25.4333,unlocode
+EL_0GRJTY,GRJTY,Astypalaia,EL,36.55,26.35,unlocode
+EL_0GRKAR,GRKAR,Karlovasi,EL,37.8,26.6833,world_port_index
+EL_0GRKAS,GRKAS,Megisti Kastelorizou,EL,36.15,29.6,unlocode
+EL_0GRKEA,GRKEA,Kea,EL,37.65,24.3167,unlocode
+EL_0GRKEM,GRKEM,Kosta Ermionidas,EL,37.3,23.1667,unlocode
+EL_0GRKER,GRKER,Keramoti,EL,40.8667,24.7,unlocode
+EL_0GRKGS,GRKGS,Kos,EL,36.9,27.2833,world_port_index
+EL_0GRKIM,GRKIM,Kymi,EL,38.6333,24.1,unlocode
+EL_0GRKIO,GRKIO,Kiato,EL,38.0,22.75,unlocode
+EL_0GRKLS,GRKLS,Kaloi Limenes Rethymnou,EL,34.9318,24.8019,openstreetmap (Kaloi Limenes)
+EL_0GRKLX,GRKLX,Kalamata,EL,37.0167,22.1167,world_port_index
+EL_0GRKMI,GRKMI,Kalymnos,EL,36.95,26.9833,world_port_index
+EL_0GRKMS,GRKMS,Kimolos,EL,36.7833,24.5833,unlocode
+EL_0GRKOF,GRKOF,"Koufonisi, Kyklades",EL,36.9333,25.6,unlocode
+EL_0GRKRE,GRKRE,Sifnos,EL,36.9833,24.6667,unlocode
+EL_0GRKRT,GRKRT,Korinthos,EL,37.9333,22.9167,unlocode
+EL_0GRKSJ,GRKSJ,Kasos,EL,35.4167,26.9167,unlocode
+EL_0GRKTS,GRKTS,Keratsini,EL,37.9667,23.6,unlocode
+EL_0GRKVA,GRKVA,Kavala,EL,40.9333,24.4,world_port_index
+EL_0GRKYL,GRKYL,Kylini,EL,37.9333,21.15,unlocode
+EL_0GRKYM,GRKYM,Kymasi,EL,38.8333,23.4667,world_port_index
+EL_0GRKYT,GRKYT,Kythnos,EL,37.3833,24.4,unlocode
+EL_0GRLAV,GRLAV,Lavrio,EL,37.7,24.0667,world_port_index
+EL_0GRLFK,GRLFK,Lefkimmi,EL,39.4167,20.1,unlocode
+EL_0GRLIN,GRLIN,Linoperamata Irakleiou,EL,35.35,25.05,unlocode
+EL_0GRLIP,GRLIP,Leipsoi Dodekanisou,EL,37.2833,26.7667,unlocode
+EL_0GRLIX,GRLIX,Lixouri,EL,38.2,20.4333,unlocode
+EL_0GRLRS,GRLRS,Lakki Lerou,EL,37.1833,26.8,unlocode
+EL_0GRLRY,GRLRY,Larymna,EL,38.5667,23.2833,unlocode
+EL_0GRLVR,GRLVR,Aliverio,EL,38.3833,24.05,world_port_index
+EL_0GRMDR,GRMDR,Moudros Limnou,EL,39.8667,25.2667,unlocode
+EL_0GRMEL,GRMEL,Messolongi,EL,38.3667,21.4167,world_port_index
+EL_0GRMGN,GRMGN,Meganisi,EL,38.6667,20.75,unlocode
+EL_0GRMGR,GRMGR,Megara,EL,37.9667,23.4,world_port_index
+EL_0GRMHI,GRMHI,Mesta Chiou,EL,38.2833,25.9333,unlocode
+EL_0GRMJT,GRMJT,Mytilini,EL,39.1,26.5667,world_port_index
+EL_0GRMLO,GRMLO,Adamas Milou,EL,36.7167,24.45,world_port_index
+EL_0GRMOL,GRMOL,Molyvos Lesvou,EL,39.3667,26.15,unlocode
+EL_0GRMRM,GRMRM,Marmari,EL,38.05,24.3167,unlocode
+EL_0GRMYR,GRMYR,Myrina,EL,39.8667,25.0667,unlocode
+EL_0GRNAF,GRNAF,Nafplio,EL,37.5667,22.8,unlocode
+EL_0GRNEA,GRNEA,Neapoli Lakonias,EL,36.5,23.0667,unlocode
+EL_0GRNID,GRNID,Nydri,EL,38.7,20.7167,unlocode
+EL_0GRNIS,GRNIS,Nissyros,EL,36.6167,27.1333,unlocode
+EL_0GRNMA,GRNMA,Nea Moudania Chalkidikis,EL,40.2333,23.2833,unlocode
+EL_0GRNST,GRNST,Nea Styra,EL,38.1833,24.2,unlocode
+EL_0GRORO,GRORO,Oropos,EL,38.3167,23.7833,unlocode
+EL_0GROUR,GROUR,Ouranoupoli Chalkidikis,EL,40.3167,23.9833,unlocode
+EL_0GRPAA,GRPAA,Palaia Psara Chiou,EL,38.5333,25.5667,unlocode
+EL_0GRPAO,GRPAO,Paloukia Salaminas,EL,37.9667,23.5333,unlocode
+EL_0GRPAS,GRPAS,Paros,EL,37.0833,25.15,unlocode
+EL_0GRPAX,GRPAX,Paxoi,EL,39.2,20.1833,unlocode
+EL_0GRPER,GRPER,Perama,EL,37.9667,23.55,unlocode
+EL_0GRPET,GRPET,Petra Lesvou,EL,38.3667,23.0667,unlocode
+EL_0GRPIR,GRPIR,Piraeus,EL,37.9333,23.65,world_port_index
+EL_0GRPIS,GRPIS,Pisaetos Ithakis,EL,38.35,20.6833,unlocode
+EL_0GRPKE,GRPKE,Poros Kefallinias,EL,38.1524,20.7733,openstreetmap (Poros (Cefalonia))
+EL_0GRPLG,GRPLG,Platygiali Aitoloakarnanias,EL,38.4667,21.1,unlocode
+EL_0GRPMS,GRPMS,Patmos,EL,37.3167,26.55,unlocode
+EL_0GRPPI,GRPPI,Prinos Thasou,EL,40.75,24.5667,unlocode
+EL_0GRPTL,GRPTL,Porto Lagos,EL,41.0,25.1333,world_port_index
+EL_0GRPTR,GRPTR,Poros Troizinias,EL,37.5269,23.4752,openstreetmap (Poros)
+EL_0GRPVK,GRPVK,Preveza,EL,38.95,20.75,world_port_index
+EL_0GRPYT,GRPYT,Pythagorio,EL,37.6833,26.95,world_port_index
+EL_0GRRAF,GRRAF,Rafina,EL,38.0204,24.0073,openstreetmap (Rafina)
+EL_0GRRET,GRRET,Rethymno,EL,35.3667,24.4667,world_port_index
+EL_0GRRHO,GRRHO,Rodos,EL,36.45,28.2333,world_port_index
+EL_0GRRIO,GRRIO,Rio,EL,38.3019,21.7826,openstreetmap (Rio)
+EL_0GRSAM,GRSAM,Samothraki,EL,40.4833,25.5167,unlocode
+EL_0GRSER,GRSER,Serifos,EL,37.15,24.5,unlocode
+EL_0GRSHA,GRSHA,Stavros Chalkidikis,EL,,,
+EL_0GRSHC,GRSHC,"Schoinousa, Kyklades",EL,36.8667,25.5,unlocode
+EL_0GRSKG,GRSKG,Thessaloniki,EL,40.6333,22.9333,world_port_index
+EL_0GRSKO,GRSKO,Skopelos,EL,39.1402,23.6814,openstreetmap (Skopelos)
+EL_0GRSKU,GRSKU,Linaria Skyrou,EL,38.9,24.5667,unlocode
+EL_0GRSLA,GRSLA,Souvala Aiginas,EL,37.7667,23.4833,unlocode
+EL_0GRSMI,GRSMI,Sami,EL,37.75,26.9667,world_port_index
+EL_0GRSPE,GRSPE,Spetses,EL,37.2667,23.15,unlocode
+EL_0GRSTI,GRSTI,Stratonio,EL,40.5167,23.8333,world_port_index
+EL_0GRSUD,GRSUD,Souda Bay,EL,35.4871,24.0659,openstreetmap (Souda)
+EL_0GRSYM,GRSYM,Symi,EL,36.6,27.8333,unlocode
+EL_0GRSYS,GRSYS,Stylida,EL,38.9167,22.6167,unlocode
+EL_0GRTIL,GRTIL,Tilos Dodekanisou,EL,36.4167,27.3667,unlocode
+EL_0GRTIN,GRTIN,Tinos,EL,37.5333,25.1667,unlocode
+EL_0GRTRS,GRTRS,Thirasia,EL,36.4333,25.35,unlocode
+EL_0GRTRY,GRTRY,Trypiti Chalkidikis,EL,40.3667,23.9167,unlocode
+EL_0GRTSO,GRTSO,Thasos,EL,40.7782,24.7059,openstreetmap (Thasos)
+EL_0GRVOL,GRVOL,Volos,EL,39.3544,22.9403,world_port_index
+EL_0GRVTH,GRVTH,Vathy Samou,EL,37.75,26.9833,unlocode
+EL_0GRZTH,GRZTH,Zakynthos,EL,37.7833,20.9,unlocode
+ES_1ESAVS,ESAVS,Avilés,ES,43.6,-5.9333,world_port_index
+ES_1ESBIO,ESBIO,Bilbao,ES,43.35,-3.05,world_port_index
+ES_1ESBRM,ESBRM,Bermeo,ES,43.4192,-2.7156,world_port_index
+ES_1ESFRO,ESFRO,Ferrol,ES,43.4833,-8.2333,world_port_index
+ES_1ESGIJ,ESGIJ,Gijón,ES,43.55,-5.6667,world_port_index
+ES_1ESLCG,ESLCG,La Coruña,ES,43.3667,-8.4,world_port_index
+ES_1ESMPG,ESMPG,Marín-Pontevedra,ES,42.4,-8.7,world_port_index
+ES_1ESPAS,ESPAS,Pasajes,ES,43.3333,-1.9333,world_port_index
+ES_1ESSDR,ESSDR,Santander,ES,43.4667,-3.7833,world_port_index
+ES_1ESVGO,ESVGO,Vigo,ES,42.2333,-8.7167,world_port_index
+ES_1ESVIL,ESVIL,Villagarcía (de Arosa),ES,42.6,-8.7667,world_port_index
+ES_2ESACA,ESACA,Alcanar,ES,40.55,0.4833,unlocode
+ES_2ESAGA,ESAGA,Agaete,ES,28.1167,-15.7,unlocode
+ES_2ESAGP,ESAGP,Málaga,ES,36.7167,-4.4167,world_port_index
+ES_2ESALC,ESALC,Alicante,ES,38.3333,-0.4833,world_port_index
+ES_2ESALG,ESALG,Algeciras,ES,36.1333,-5.4333,world_port_index
+ES_2ESBCN,ESBCN,Barcelona,ES,41.35,2.1667,world_port_index
+ES_2ESCAD,ESCAD,Cádiz,ES,36.5333,-6.3,world_port_index
+ES_2ESCAR,ESCAR,Cartagena,ES,37.5833,-0.9833,world_port_index
+ES_2ESCAS,ESCAS,Castellón,ES,39.9833,-0.0333,unlocode
+ES_2ESGAR,ESGAR,Garrucha,ES,37.1833,-1.8167,world_port_index
+ES_2ESHUV,ESHUV,Huelva,ES,37.25,-6.95,world_port_index
+ES_2ESLEI,ESLEI,Almería,ES,36.8333,-2.4667,world_port_index
+ES_2ESLPA,ESLPA,Las Palmas,ES,28.15,-15.4167,world_port_index
+ES_2ESMJB,ESMJB,Morro Jable,ES,28.0502,-14.3522,openstreetmap (Morro Jable)
+ES_2ESMOT,ESMOT,Motril,ES,36.75,-3.5167,world_port_index
+ES_2ESPAL,ESPAL,Palamós,ES,41.8333,3.1167,world_port_index
+ES_2ESPMI,ESPMI,Palma de Mallorca,ES,39.5667,2.6333,world_port_index
+ES_2ESQFU,ESQFU,Corralejo,ES,28.7401,-13.8694,openstreetmap (Corralejo)
+ES_2ESQLY,ESQLY,Playa Blanca,ES,28.8632,-13.8299,openstreetmap (Playa Blanca)
+ES_2ESSCT,ESSCT,Santa Cruz de Tenerife,ES,28.4667,-16.2333,world_port_index
+ES_2ESSVQ,ESSVQ,Sevilla,ES,37.3667,-6.0,world_port_index
+ES_2ESTAR,ESTAR,Tarragona,ES,41.1,1.2333,world_port_index
+ES_2ESVLC,ESVLC,Valencia,ES,39.45,-0.3167,world_port_index
+ES_3ESCEU,ESCEU,Ceuta,ES,35.9,-5.3167,world_port_index
+ES_4ESMLN,ESMLN,Melilla,ES,35.3167,-2.8833,unlocode
+FI_0FI002,FI002,HaminaKotka,FI,60.4673,26.9459,openstreetmap (Kotka)
+FI_0FIHEL,FIHEL,Helsinki,FI,60.1667,24.9667,world_port_index
+FI_0FIHKO,FIHKO,Hanko,FI,59.8167,22.95,world_port_index
+FI_0FIINK,FIINK,Inkoo,FI,60.0167,23.9167,world_port_index
+FI_0FIKAS,FIKAS,Kaskinen,FI,62.3833,21.2333,world_port_index
+FI_0FIKEM,FIKEM,Kemi,FI,65.7333,24.5667,world_port_index
+FI_0FIKOK,FIKOK,Kokkola,FI,63.85,23.0167,world_port_index
+FI_0FINLI,FINLI,Naantali,FI,60.4667,22.0167,world_port_index
+FI_0FIOUL,FIOUL,Oulu,FI,65.0167,25.4,world_port_index
+FI_0FIPAR,FIPAR,Parainen,FI,60.2833,22.0667,world_port_index
+FI_0FIPOR,FIPOR,Pori,FI,61.4833,21.8,world_port_index
+FI_0FIPRS,FIPRS,Pietarsaari,FI,63.6833,22.6667,world_port_index
+FI_0FIRAA,FIRAA,Raahe,FI,64.6833,24.4167,world_port_index
+FI_0FIRAU,FIRAU,Rauma,FI,61.125,21.4461,world_port_index
+FI_0FISKV,FISKV,Sköldvik,FI,60.3,25.6333,world_port_index
+FI_0FITKU,FITKU,Turku,FI,60.45,22.2333,world_port_index
+FI_0FITOR,FITOR,Tornio,FI,65.7667,24.1667,world_port_index
+FI_0FIUKI,FIUKI,Uusikaupunki,FI,60.8,21.4,world_port_index
+FI_0FIVAA,FIVAA,Vaasa,FI,63.1,21.5833,world_port_index
+FR_1FRBAY,FRBAY,Bayonne,FR,43.5,-1.4667,world_port_index
+FR_1FRBES,FRBES,Brest,FR,48.3833,-4.5,world_port_index
+FR_1FRBOD,FRBOD,Bordeaux,FR,44.8667,-0.5667,world_port_index
+FR_1FRCER,FRCER,Cherbourg,FR,49.65,-1.6333,world_port_index
+FR_1FRCFR,FRCFR,Caen,FR,49.1833,-0.35,world_port_index
+FR_1FRCQF,FRCQF,Calais,FR,50.9667,1.85,world_port_index
+FR_1FRDKK,FRDKK,Dunkerque,FR,51.05,2.3833,world_port_index
+FR_1FRDPE,FRDPE,Dieppe,FR,49.9333,1.0833,world_port_index
+FR_1FRLEH,FRLEH,Le Havre,FR,49.4833,0.1167,world_port_index
+FR_1FRLRH,FRLRH,La Rochelle,FR,46.15,-1.15,world_port_index
+FR_1FRLRT,FRLRT,Lorient,FR,47.75,-3.35,world_port_index
+FR_1FRNTE,FRNTE,Nantes Saint-Nazaire,FR,47.2,-1.5667,world_port_index
+FR_1FRSML,FRSML,St Malo,FR,48.65,-2.0167,world_port_index
+FR_1FRURO,FRURO,Rouen,FR,49.45,1.0667,world_port_index
+FR_2FRBIA,FRBIA,Bastia,FR,42.7,9.45,world_port_index
+FR_2FRMRS,FRMRS,Marseille,FR,43.3167,5.3667,world_port_index
+FR_2FRNOU,FRNOU,Port-la-Nouvelle,FR,43.0167,3.0667,world_port_index
+FR_2FRSET,FRSET,Sète,FR,43.4,3.7,world_port_index
+FR_2FRTLN,FRTLN,Toulon,FR,43.1,5.9167,world_port_index
+FR_4GPPTP,GPPTP,Pointe-à-Pitre (Guadeloupe),FR,16.2333,-61.5333,world_port_index
+FR_4MQFDF,MQFDF,Fort-de France (Martinique),FR,14.6,-61.0667,world_port_index
+FR_5REPDG,REPDG,Port Réunion (ex Pointe-des-Galets) (Réunion),FR,-20.9355,55.2917,openstreetmap (Le Port)
+HR_0HRBAK,HRBAK,Bakar,HR,45.3,14.5333,world_port_index
+HR_0HROMI,HROMI,Omisalj,HR,45.2167,14.55,world_port_index
+HR_0HRPLE,HRPLE,Ploce,HR,43.05,17.4333,world_port_index
+HR_0HRRJK,HRRJK,Rijeka,HR,45.3333,14.4333,world_port_index
+HR_0HRSPU,HRSPU,Split,HR,43.5,16.4333,world_port_index
+IE_0IEBYT,IEBYT,Bantry Bay,IE,51.6833,-9.45,unlocode
+IE_0IEDDK,IEDDK,Dundalk,IE,54.0046,-6.4009,openstreetmap (Dundalk)
+IE_0IEDRO,IEDRO,Drogheda,IE,53.7167,-6.3,world_port_index
+IE_0IEDUB,IEDUB,Dublin,IE,53.3471,-6.219,"openstreetmap (Alexandra Basin, Dublin Port)"
+IE_0IEGWY,IEGWY,Galway,IE,53.2667,-9.05,world_port_index
+IE_0IEKLN,IEKLN,Kinsale,IE,51.7057,-8.523,openstreetmap (Kinsale)
+IE_0IELMK,IELMK,Limerick,IE,52.6333,-8.6167,world_port_index
+IE_0IENRS,IENRS,New Ross,IE,52.3833,-6.95,world_port_index
+IE_0IEORK,IEORK,Cork,IE,51.85,-8.2667,world_port_index
+IE_0IEROS,IEROS,Rosslare Harbour,IE,52.2497,-6.3401,openstreetmap (Rosslare Harbour)
+IE_0IEWAT,IEWAT,Waterford,IE,52.2667,-7.1167,world_port_index
+IT_0IT004,IT004,Eolie,IT,38.4693,14.9565,openstreetmap (Lipari)
+IT_0ITAOI,ITAOI,Ancona,IT,43.629,13.494,world_port_index
+IT_0ITAUG,ITAUG,Augusta,IT,37.2167,15.2333,world_port_index
+IT_0ITBDS,ITBDS,Brindisi,IT,40.65,17.9833,world_port_index
+IT_0ITBRI,ITBRI,Bari,IT,41.146,16.846,world_port_index
+IT_0ITCAG,ITCAG,Cagliari,IT,39.19,9.102,world_port_index
+IT_0ITCTA,ITCTA,Catania,IT,37.5,15.1,world_port_index
+IT_0ITCVV,ITCVV,Civitavecchia,IT,42.102,11.771,world_port_index
+IT_0ITFAL,ITFAL,Falconara Marittima,IT,43.6207,13.3844,openstreetmap (Falconara Marittima)
+IT_0ITFCO,ITFCO,Fiumicino,IT,41.772,12.214,world_port_index
+IT_0ITGAE,ITGAE,Gaeta,IT,41.223,13.577,world_port_index
+IT_0ITGEA,ITGEA,Gela,IT,37.0667,14.25,world_port_index
+IT_0ITGIT,ITGIT,Gioia Tauro,IT,38.444,15.89,world_port_index
+IT_0ITGOA,ITGOA,Genova,IT,44.4067,8.8614,world_port_index
+IT_0ITLIV,ITLIV,Livorno,IT,43.542,10.29,world_port_index
+IT_0ITMDC,ITMDC,Marina di Carrara,IT,44.027,10.047,world_port_index
+IT_0ITMLZ,ITMLZ,Milazzo,IT,38.2167,15.25,world_port_index
+IT_0ITMNF,ITMNF,Monfalcone,IT,45.7833,13.55,world_port_index
+IT_0ITMSN,ITMSN,Messina,IT,38.2,15.5667,world_port_index
+IT_0ITNAP,ITNAP,Napoli,IT,40.833,14.275,world_port_index
+IT_0ITOLB,ITOLB,Olbia,IT,40.925,9.528,world_port_index
+IT_0ITOTN,ITOTN,Ortona,IT,42.35,14.4167,world_port_index
+IT_0ITPFX,ITPFX,Porto Foxi,IT,39.0833,9.0333,world_port_index
+IT_0ITPIO,ITPIO,Piombino,IT,42.933,10.557,world_port_index
+IT_0ITPMO,ITPMO,Palermo,IT,38.119,13.38,world_port_index
+IT_0ITPTO,ITPTO,Porto Torres,IT,40.852,8.396,world_port_index
+IT_0ITPZL,ITPZL,Pozzallo,IT,36.7167,14.85,world_port_index
+IT_0ITQOS,ITQOS,Oristano,IT,39.8667,8.55,world_port_index
+IT_0ITRAN,ITRAN,Ravenna,IT,44.4167,12.2,unlocode
+IT_0ITREG,ITREG,Reggio di Calabria,IT,38.129,15.65,world_port_index
+IT_0ITSAL,ITSAL,Salerno,IT,40.6667,14.75,world_port_index
+IT_0ITSIR,ITSIR,Siracusa,IT,37.05,15.2833,world_port_index
+IT_0ITSPE,ITSPE,La Spezia,IT,44.1,9.8333,world_port_index
+IT_0ITSVN,ITSVN,Savona,IT,44.3167,8.5,world_port_index
+IT_0ITTAR,ITTAR,Taranto,IT,40.4667,17.2,world_port_index
+IT_0ITTRS,ITTRS,Trieste,IT,45.651,13.746,world_port_index
+IT_0ITVCE,ITVCE,Venezia,IT,45.4167,12.4333,world_port_index
+LT_0LTBOT,LTBOT,Butinge,LT,56.0333,20.95,world_port_index
+LT_0LTKLJ,LTKLJ,Klaipeda,LT,55.7167,21.1167,world_port_index
+LV_0LVLPX,LVLPX,Liepaja,LV,56.5167,21.0167,world_port_index
+LV_0LVRIX,LVRIX,Riga,LV,56.95,24.1,world_port_index
+LV_0LVVNT,LVVNT,Ventspils,LV,57.4,21.5333,world_port_index
+MT_0MTMAR,MTMAR,Marsaxlokk,MT,35.8267,14.5483,world_port_index
+MT_0MTMGZ,MTMGZ,"Mgarr, Gozo",MT,36.0167,14.2833,unlocode
+MT_0MTMLA,MTMLA,Valletta,MT,35.9,14.5167,world_port_index
+NL_0NLAMS,NLAMS,Amsterdam,NL,52.3667,4.9,world_port_index
+NL_0NLDZL,NLDZL,Delfzijl,NL,53.3333,6.9333,world_port_index
+NL_0NLHAR,NLHAR,Harlingen,NL,53.1833,5.4167,world_port_index
+NL_0NLMOE,NLMOE,Moerdijk,NL,51.6833,4.5667,unlocode
+NL_0NLRTM,NLRTM,Rotterdam,NL,51.9,4.4833,world_port_index
+NL_0NLTNZ,NLTNZ,Terneuzen,NL,51.35,3.8167,world_port_index
+NL_0NLVLA,NLVLA,Vlaardingen,NL,51.9,4.35,world_port_index
+NL_0NLVLI,NLVLI,Vlissingen,NL,51.45,3.6,world_port_index
+PL_0PLGDN,PLGDN,Gdansk,PL,54.35,18.6667,world_port_index
+PL_0PLGDY,PLGDY,Gdynia,PL,54.5333,18.55,world_port_index
+PL_0PLPLC,PLPLC,Police,PL,53.5667,14.5667,world_port_index
+PL_0PLSWI,PLSWI,Swinoujscie,PL,53.9167,14.2667,world_port_index
+PL_0PLSZZ,PLSZZ,Szczecin,PL,53.4167,14.55,world_port_index
+PT_0PTAVE,PTAVE,Aveiro,PT,40.65,-8.65,world_port_index
+PT_0PTCDP,PTCDP,"Cais do Pico (Ilha do Pico, Açores)",PT,38.5167,-28.3167,unlocode
+PT_0PTCNL,PTCNL,Caniçal,PT,32.7333,-16.7333,unlocode
+PT_0PTFAO,PTFAO,Faro,PT,37.0333,-7.9333,world_port_index
+PT_0PTFDF,PTFDF,Figueira da Foz,PT,40.15,-8.85,world_port_index
+PT_0PTFNC,PTFNC,Funchal (Madeira),PT,32.6333,-16.9167,world_port_index
+PT_0PTHOR,PTHOR,"Horta (Ilha das Faial, Açores)",PT,38.5333,-28.6333,world_port_index
+PT_0PTLAJ,PTLAJ,"Lajes das Flores (Ilha das Flores, Açores)",PT,39.3833,-31.1667,unlocode
+PT_0PTLEI,PTLEI,Leixões,PT,41.1833,-8.7,world_port_index
+PT_0PTLIS,PTLIS,Lisboa,PT,38.7,-9.1667,world_port_index
+PT_0PTPDL,PTPDL,"Ponta Delgada (Ilha de S. Miguel, Açores)",PT,37.7333,-25.6667,world_port_index
+PT_0PTPRG,PTPRG,"Praia da Graciosa (Ilha da Graciosa, Açores)",PT,39.05,-27.9667,unlocode
+PT_0PTPRV,PTPRV,"Praia da Vitória (Ilha Terceira, Açores)",PT,38.7167,-27.05,world_port_index
+PT_0PTPXO,PTPXO,"Porto Santo (Ilha de Porto Santo, Madeira)",PT,33.0667,-16.3333,unlocode
+PT_0PTSET,PTSET,Setúbal,PT,38.5167,-8.9,world_port_index
+PT_0PTSIE,PTSIE,Sines,PT,37.95,-8.8667,world_port_index
+PT_0PTVDC,PTVDC,Viana do Castelo,PT,41.7,-8.8333,world_port_index
+PT_0PTVDP,PTVDP,"Vila do Porto (Ilha de Sta Maria, Açores)",PT,36.9333,-25.15,world_port_index
+PT_0PTVEL,PTVEL,"Velas (Ilha de São Jorge, Açores)",PT,38.6833,-28.2167,unlocode
+RO_0ROCND,ROCND,Constanta,RO,44.1667,28.65,world_port_index
+RO_0ROGAL,ROGAL,Galati,RO,45.4167,28.0833,world_port_index
+SE_1SEAHU,SEAHU,Åhus,SE,55.9275,14.3281,world_port_index
+SE_1SEGVX,SEGVX,Gävle,SE,60.6833,17.1667,world_port_index
+SE_1SEHAN,SEHAN,Hargshamn,SE,60.1833,18.45,world_port_index
+SE_1SEHEL,SEHEL,Helsingborg,SE,56.0353,12.6878,world_port_index
+SE_1SEHND,SEHND,Härnösand,SE,62.6333,17.9333,world_port_index
+SE_1SEKAA,SEKAA,Karlskrona,SE,56.1667,15.6,world_port_index
+SE_1SEKAN,SEKAN,Karlshamn,SE,56.1528,14.8692,world_port_index
+SE_1SEKAX,SEKAX,Kalix,SE,65.8589,23.1403,openstreetmap (Kalix)
+SE_1SEKLI,SEKLI,Klintehamn,SE,57.3833,18.2,world_port_index
+SE_1SEKLR,SEKLR,Kalmar,SE,56.6667,16.3667,world_port_index
+SE_1SEKOG,SEKOG,Köping,SE,59.5167,15.9833,unlocode
+SE_1SELLA,SELLA,Luleå,SE,65.5833,22.1667,world_port_index
+SE_1SENRK,SENRK,Norrköping,SE,58.5833,16.2,world_port_index
+SE_1SEOER,SEOER,Örnsköldsvik,SE,63.2833,18.7167,world_port_index
+SE_1SEOSK,SEOSK,Oskarshamn,SE,57.2667,16.45,world_port_index
+SE_1SEPIT,SEPIT,Piteå,SE,65.3167,21.4833,world_port_index
+SE_1SESDL,SESDL,Sundsvall,SE,62.3833,17.35,world_port_index
+SE_1SESFT,SESFT,Skellefteå,SE,64.6833,21.2333,world_port_index
+SE_1SESOE,SESOE,Södertälje,SE,59.1833,17.65,world_port_index
+SE_1SESTO,SESTO,Stockholm,SE,59.3333,18.05,world_port_index
+SE_1SESTQ,SESTQ,Strängnäs,SE,59.3833,17.0333,unlocode
+SE_1SETRG,SETRG,Trelleborg,SE,55.36,13.1506,world_port_index
+SE_1SEUME,SEUME,Umeå,SE,63.7,20.35,world_port_index
+SE_1SEVBY,SEVBY,Visby,SE,57.6333,18.2833,world_port_index
+SE_1SEVST,SEVST,Västerås,SE,59.6167,16.55,world_port_index
+SE_1SEVVK,SEVVK,Västervik,SE,57.7667,16.65,world_port_index
+SE_1SEYST,SEYST,Ystad,SE,55.4183,13.8181,world_port_index
+SE_2SEAMA,SEAMA,Åmål,SE,59.05,12.7,unlocode
+SE_2SEGOT,SEGOT,Göteborg,SE,57.7097,11.9547,world_port_index
+SE_2SEHAD,SEHAD,Halmstad,SE,56.6667,12.8667,world_port_index
+SE_2SEHON,SEHON,Hönsäter,SE,58.6333,13.4167,unlocode
+SE_2SEKHN,SEKHN,Kristinehamn,SE,59.3333,14.1167,unlocode
+SE_2SEKSD,SEKSD,Karlstad,SE,59.3667,13.5,unlocode
+SE_2SELDK,SELDK,Lidköping,SE,58.5,13.5,unlocode
+SE_2SEOTT,SEOTT,Otterbäcken,SE,58.95,14.0333,unlocode
+SE_2SESMD,SESMD,Strömstad,SE,58.9333,11.1667,world_port_index
+SE_2SETHN,SETHN,Trollhättan (Ports),SE,58.2667,12.3,unlocode
+SE_2SEUDD,SEUDD,Uddevalla,SE,58.3347,11.8775,world_port_index
+SE_2SEVAG,SEVAG,Varberg,SE,57.1089,12.2325,world_port_index
+SE_2SEVAN,SEVAN,Vänersborg,SE,58.3667,12.3167,unlocode
+SI_0SIKOP,SIKOP,Koper,SI,45.55,13.7333,world_port_index
+DE_1DEITZ,DEITZ,Itzehoe,DE,53.9167,9.5167,world_port_index
+DE_1DEWED,DEWED,Wedel-Schulau,DE,53.581,9.7039,openstreetmap (Wedel)
+EL_0GRAGO,GRAGO,Agios Efstratios Lesvou,EL,39.5333,24.9833,unlocode
+EL_0GRDIK,GRDIK,Diakofti Kythiron,EL,36.2667,23.0833,unlocode
+EL_0GRGYT,GRGYT,Gytheio,EL,36.75,22.5667,world_port_index
+EL_0GRKIS,GRKIS,Kasteli Kissamou,EL,35.5167,23.6333,unlocode
+EL_0GRKST,GRKST,Karystos,EL,38.0167,24.4167,unlocode
+EL_0GRORE,GRORE,Oreoi,EL,38.95,23.0833,unlocode
+FR_1FRROS,FRROS,Roscoff,FR,48.7333,-3.9833,world_port_index
+FR_2FRNCE,FRNCE,Nice,FR,43.7,7.2833,world_port_index
+FR_3GFCAY,GFCAY,Cayenne,FR,4.9333,-52.3333,unlocode
+LV_0LVSKU,LVSKU,Skulte,LV,57.3167,24.4333,unlocode
+DK_0DKARH,DKARH,Avedore Rastofhavn,DK,55.6314,12.4602,openstreetmap (Avedøre)
+DK_0DKKAL,DKKAL,Kalundborg,DK,55.6833,11.1,world_port_index
+IE_0IEGRN,IEGRN,Greenore,IE,54.0333,-6.1333,world_port_index
+IT_0ITATX,ITATX,Arbatax,IT,39.9333,9.7,world_port_index
+IT_0ITCHI,ITCHI,Chioggia,IT,45.2333,12.3,world_port_index
