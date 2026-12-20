@@ -15,6 +15,11 @@ Tutti i dati sono **reali**, scaricati dall'API pubblica di Eurostat con [src/fe
 | `data/raw/eurostat/road_flows.csv` | Tonnellate di merci su strada tra coppie di paesi europei (tabella `road_go_ia_lgtt`, 2021–2025) |
 | `data/raw/eurostat/port_flows.csv` | Tonnellate in entrata e in uscita per porto e paese partner (tabelle `mar_go_am_<paese>`, 2023–2025) |
 
+| `data/processed/port_flows_clean.csv` | Flussi dei porti con i tre gruppi divisi in sedi singole (quote stimate) |
+| `data/processed/port_coordinates.csv` | Coordinate di 478 porti su 480, con la fonte di ciascuna |
+| `data/processed/country_centroids.csv` | Un punto di riferimento per paese |
+| `data/processed/port_partner_shares.csv` | Per ogni porto, quota di ogni paese partner sul totale (entrata e uscita) |
+
 Descrizione delle colonne in [docs/data_dictionary.md](docs/data_dictionary.md).
 
 ## Limiti dei dati
@@ -25,6 +30,35 @@ Descrizione delle colonne in [docs/data_dictionary.md](docs/data_dictionary.md).
 - Dal 2022 Eurostat dà un solo dato per Antwerp-Bruges e per HAROPA (e dal 2011 per Zeeland Seaports). Le sedi sono state separate con la quota dell'ultimo anno in cui erano pubblicate separate: sono **stime**, dichiarate nelle colonne `split_method` e `share_year`.
 - Alcuni paesi hanno dati riservati (per esempio l'Estonia nei porti).
 - **Voci non localizzabili.** Due voci di Eurostat non sono porti: i dati riservati dell'Estonia (più porti uniti) e i trasbordi nave-nave in Grecia (19.394 mila tonnellate nel 2025, lo 0,6% dei porti). Restano nei **totali** (per paese e generale), che così coincidono con Eurostat. Sono invece esclusi dalle mappe e dai KPI e dalle classifiche per singolo porto, e il notebook mostra una riga di riconciliazione con il volume non localizzato.
+
+## Qualità e affidabilità dei dati
+Dati osservati di Eurostat, controllati quando possibile. **"Controllato" significa coerente e completo, non dimostrato vero**: sono le quantità dichiarate dai paesi a Eurostat e non abbiamo un riferimento esterno per confrontarle con la merce realmente movimentata.
+
+**Verificato (anno 2025, salvo diversa indicazione)**
+- *Provenienza della merce in entrata nei porti.* Per il **99,3%** del volume importato il paese di origine è dichiarato. Per 432 dei 450 porti con import (96%) la somma delle origini coincide con il totale del porto entro l'1%.
+- *Quote dei partner* (`port_partner_shares.csv`, 2023–2025). Su 2.611 combinazioni porto-anno-direzione, 2.574 hanno la somma delle quote tra 0,95 e 1,01. Le altre 37 sono porti piccoli (603 mila tonnellate nel 2025).
+- *Totali.* La divisione dei tre gruppi di porti conserva i totali di Eurostat (differenza 0,00 mila tonnellate per ogni gruppo). I totali dei porti singoli sono identici prima e dopo la divisione.
+- *Coordinate.* 478 porti su 480 hanno una posizione (99,4% dei volumi). I due senza posizione sono aggregati che non sono porti.
+- *Riconciliazione.* I totali per paese e il totale generale coincidono con Eurostat. Due voci non localizzabili restano nei totali e sono escluse da mappe e KPI per porto (vedi "Limiti dei dati").
+
+**Confronto tra le due dichiarazioni dello stesso flusso (non pienamente coerenti)**
+Ogni flusso tra due paesi compare due volte: come uscita dichiarata dal porto di partenza e come entrata dichiarata dal porto di arrivo. Sulle 362 coppie di paesi con entrambi i lati (solo paesi che trasmettono i dati dei porti):
+- per le 110 coppie con almeno 1.000 mila tonnellate in partenza, il rapporto arrivo/partenza ha mediana 1,04 e il 50% centrale va da 0,95 a 1,25; il **56%** è entro ±20% e il 43% entro ±10%;
+- in totale l'entrata è più alta dell'**11%** (668.799 contro 602.309 mila tonnellate);
+- caso estremo, Paesi Bassi → Spagna: 3.736 dichiarati in partenza contro 7.551 in arrivo (2025), con lo stesso rapporto di circa 2 nel 2023 e nel 2024. La causa **non è verificata**. È noto che i porti olandesi hanno il 14,3% della merce in uscita con destinazione sconosciuta (gli altri paesi controllati stanno sotto l'1%): può spiegare una parte dello scarto, non dimostrato che lo spieghi tutto.
+
+Non sappiamo quale dei due lati sia più affidabile, quindi nelle analisi non si sommano né si fondono: ogni analisi dichiara il lato usato. I flussi tra due paesi che trasmettono i dati vanno disegnati da un solo lato, e i flussi nazionali (da un porto a un altro dello stesso paese, 206 e 217 milioni di tonnellate in uscita e in entrata nel 2025) compaiono ai due capi.
+
+**Perché non c'è una mappa porto → porto**
+Con i dati disponibili non si possono ricavare coppie di porti. Una stima proporzionale esiste (vedi [docs/metodo_stima_destinazioni.md](docs/metodo_stima_destinazioni.md)) ma, sulle 331 coppie di paesi tra paesi che trasmettono i dati, solo il 2,8% del volume va verso un paese con un unico porto di arrivo e solo il 9,4% ha un porto di arrivo con almeno l'80% della quota. Per il 59% del volume il primo porto di arrivo ha meno del 50%: la stima ripeterebbe in gran parte la dimensione dei porti. **Non è usata come risultato**; se verrà aggiunta, sarà un livello separato e dichiarato come stima.
+
+**Ancora da verificare**
+- La causa dello scarto tra le dichiarazioni di partenza e di arrivo (coppia Paesi Bassi → Spagna e altre).
+- I 13 porti con copertura dell'import sotto il 95% e i 5 sopra il 101%.
+- Le quote di divisione dei tre gruppi: molto datate per Zeeland (2010) e diverse tra entrata e uscita per Le Havre/Rouen (84/16 in entrata, 55/45 in uscita).
+- Eolie, Föhr e Avedore Rastofhavn (posizione approssimata da OpenStreetMap), Falconara (raffineria, i terminali veri sono in mare) e Playa Blanca.
+- I dati stradali: non sono stati ancora controllati come quelli dei porti (stesso confronto tra dichiarazioni, valori mancanti, zeri).
+- Licenza di UN/LOCODE (non chiara) e regole specifiche dei confini GISCO.
 
 ## Struttura
 | Cartella | Contenuto |
