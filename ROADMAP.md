@@ -1,0 +1,49 @@
+# Roadmap – Route Optimizer Europa (Kepler.gl + Power BI)
+
+Aggiorna le caselle `[ ]` → `[x]` man mano che avanzi, poi fai commit.
+Ogni fase termina con un commit su GitHub (vedi "Flusso di lavoro Git" nel README).
+
+## Fase 0 – Setup
+- [x] Struttura cartelle del progetto
+- [x] Repository Git inizializzato e collegato a GitHub
+- [x] Ambiente Python (venv + pandas, jupyter, keplergl)
+- [x] Area geografica: Europa, solo dati reali (Eurostat)
+
+## Fase 1 – Dati
+- [x] Script `src/fetch_eurostat.py` (download da API Eurostat)
+- [x] `data/raw/eurostat/road_flows.csv` (flussi stradali tra paesi)
+- [x] `data/raw/eurostat/port_flows.csv` (flussi porto → paese partner)
+- [ ] Dizionario dati in `docs/data_dictionary.md`
+- [ ] Coordinate dei paesi (centroidi) e dei porti (UN/LOCODE)
+- [ ] Controlli di qualità: valori mancanti, zeri, aggregati da escludere
+
+## Fase 2 – Analisi (solo con dati disponibili)
+- [ ] Notebook `01_flussi_europei.ipynb`: pulizia e KPI
+- [ ] Corridoi stradali: quota dei flussi, concentrazione (per esempio primi 10 corridoi)
+- [ ] Squilibri: merci caricate vs scaricate per paese
+- [ ] Porti: concentrazione per paese e per porto, dipendenza da pochi partner
+- [ ] Confronto strada vs mare per paese
+- [ ] Valutazione della robustezza: cosa succede se un corridoio o un porto si ferma
+
+## Fase 3 – Mappe Kepler.gl
+- [ ] Layer archi (flussi tra paesi) con spessore proporzionale alle tonnellate
+- [ ] Layer punti (porti) con dimensione proporzionale ai volumi
+- [ ] Filtri interattivi (anno, direzione, tipo)
+- [ ] Export `maps/route_map.html` e config JSON
+
+## Fase 4 – Dashboard Power BI
+- [ ] Esportare CSV puliti in `data/processed/`
+- [ ] Modello dati e misure DAX
+- [ ] Pagine: Panoramica, Corridoi stradali, Porti, Squilibri
+- [ ] Screenshot e file `.pbix` in `powerbi/`
+
+## Fase 5 – Portfolio
+- [ ] README finale con problema, metodo, limiti, risultati e raccomandazioni
+- [ ] Video dimostrativo 30–60 s
+- [ ] Post LinkedIn + link al repository
+
+## Possibile estensione
+Cercare una fonte reale per tempi di attesa o ritardi (frontiere, porti), oggi assente nei dati Eurostat.
+
+## KPI chiave
+Quota dei primi corridoi sul totale · indice di concentrazione dei flussi · saldo caricato/scaricato per paese · volumi per porto · quota strada vs mare

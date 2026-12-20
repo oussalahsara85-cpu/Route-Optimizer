@@ -1,0 +1,61 @@
+# Route Optimizer – Rete europea dei trasporti merci
+
+Progetto di Logistics Data Analytics su **dati reali Eurostat**: individuare i corridoi e i porti dove si concentrano i flussi di merci in Europa, con mappe Kepler.gl e dashboard Power BI.
+
+> Stato: in costruzione. Vedi [ROADMAP.md](ROADMAP.md).
+
+## Obiettivo
+Capire dove passa la merce in Europa e dove la rete dipende troppo da pochi corridoi o porti, per dare indicazioni operative su rischio e capacità.
+
+## Dati
+Tutti i dati sono **reali**, scaricati dall'API pubblica di Eurostat con [src/fetch_eurostat.py](src/fetch_eurostat.py).
+
+| File | Contenuto |
+|---|---|
+| `data/raw/eurostat/road_flows.csv` | Tonnellate di merci su strada tra coppie di paesi europei (tabella `road_go_ia_lgtt`, 2021–2025) |
+| `data/raw/eurostat/port_flows.csv` | Tonnellate in entrata e in uscita per porto e paese partner (tabelle `mar_go_am_<paese>`, 2023–2025) |
+
+Descrizione delle colonne in [docs/data_dictionary.md](docs/data_dictionary.md).
+
+## Limiti dei dati
+- Eurostat pubblica **quantità aggregate** (migliaia di tonnellate), non spedizioni singole. Non ci sono tempi di consegna, ritardi o costi.
+- I colli di bottiglia si identificano quindi in modo indiretto: concentrazione dei flussi su pochi corridoi o porti e squilibri tra merci in entrata e in uscita.
+- Per i porti il partner è un paese o un'area, non un altro porto.
+- Alcuni paesi hanno dati riservati (per esempio l'Estonia nei porti).
+
+## Struttura
+| Cartella | Contenuto |
+|---|---|
+| `data/raw` | Dati scaricati, non modificati |
+| `data/processed` | Dati puliti per analisi e Power BI |
+| `notebooks` | Analisi in Jupyter |
+| `src` | Script |
+| `maps` | Mappe Kepler.gl esportate (HTML/JSON) |
+| `powerbi` | File `.pbix` e screenshot |
+| `docs` | Dizionario dati e note |
+
+## Strumenti
+Python (pandas), Kepler.gl, Jupyter, Power BI, Git/GitHub.
+
+## Come riprodurre
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+python src/fetch_eurostat.py   # scarica i dati in data/raw/eurostat
+```
+
+## Fonti
+- Eurostat, [trasporto merci su strada](https://ec.europa.eu/eurostat/statistics-explained/index.php/Road_freight_transport_statistics) e statistiche sui porti marittimi (`mar_go_am_*`).
+- Il riuso richiede la citazione della fonte. Le condizioni vanno verificate sul sito Eurostat prima della pubblicazione finale.
+
+## Flusso di lavoro Git
+```powershell
+git add .
+git commit -m "Descrizione breve della modifica"
+git push
+```
+Un commit per ogni passo concluso della roadmap.
+
+## Risultati
+_Da completare a fine progetto._
