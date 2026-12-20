@@ -49,6 +49,7 @@ python src/fetch_eurostat.py          # scarica i dati in data/raw/eurostat
 python src/split_grouped_ports.py     # divide i tre porti raggruppati in sedi singole
 python src/build_port_coordinates.py  # coordinate dei porti in data/processed
 python src/build_country_centroids.py # punto di riferimento di ogni paese in data/processed
+python src/build_port_partner_shares.py # provenienza e destinazione della merce di ogni porto, per paese
 ```
 
 ## Fonti e licenze

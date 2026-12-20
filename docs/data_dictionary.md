@@ -99,8 +99,30 @@ Un punto di riferimento per ogni paese, per disegnare gli archi sulla mappa. Cre
 - Restano senza punto `AN` (Antille Olandesi, sciolte), `IO` e `MF`: pesano meno di 0,01% dei volumi dei porti.
 - Fonti: © EuroGeographics per i confini amministrativi, tramite Eurostat GISCO; Natural Earth per Taiwan e Kosovo.
 
+## data/processed/port_partner_shares.csv
+Per ogni porto, anno e direzione: da quali paesi arriva la merce (`IN`) e verso quali paesi parte (`OUT`), con la quota sul totale del porto. Dati reali di Eurostat, senza stime. Creato da `src/build_port_partner_shares.py`.
+
+| Colonna | Significato |
+|---|---|
+| `year`, `country`, `port`, `port_locode`, `port_name`, `direction` | Come in `port_flows_clean.csv` |
+| `partner` | Paese partner (`UK` = Regno Unito, `EL` = Grecia, `CN_X_HK` = Cina esclusa Hong Kong) oppure `UNK_NSP` (località non specificate) |
+| `partner_name` | Nome del partner |
+| `partner_kind` | `country` oppure `unknown` |
+| `thousand_tonnes` | Tonnellate (migliaia) tra il porto e il partner |
+| `port_total` | Totale dichiarato dal porto per quell'anno e direzione |
+| `partner_share` | `thousand_tonnes` ÷ `port_total` (da 0 a 1) |
+| `split_method`, `share_year` | Non vuote per le sei sedi dei gruppi divisi: la provenienza è quella del gruppo (stessa distribuzione dei partner), non un'informazione propria della sede |
+
+- Le aree costiere (`US_1`, `ES_2` ...) non sono incluse: sono la scomposizione della riga paese e la sommerebbero due volte.
+- Tra i partner sconosciuti c'è solo `UNK_NSP`, che include già `UNK`, `AGG_NSP` e `OFF_NSP`.
+- Controllo: per ogni porto-anno-direzione la somma di `partner_share` è tra 0,95 e 1,01 per 2.574 combinazioni su 2.611. Le 37 fuori intervallo sono porti piccoli (603 mila tonnellate nel 2025) e dipendono dagli arrotondamenti di Eurostat o da partner mancanti.
+- Il partner è un paese, mai un porto.
+- Il porto riservato dell'Estonia (`EE_0EE88C`) compare con il 100% di partner `UNK_NSP`: non ha un paese di origine.
+- Le sei sedi dei gruppi divisi hanno la stessa distribuzione dei partner del gruppo. Per le analisi sui singoli porti vanno trattate con cautela.
+
 ## Attenzione quando si somma
 - Le righe `partner_kind = total` sono già la somma degli altri partner. Non sommarle insieme ai singoli partner.
+- Le righe `partner_kind = subregion` (per esempio `US_1`, `US_3`) sono la **scomposizione** della riga paese (`US`): la somma delle aree è uguale al paese. Per avere il totale per paese usa solo le righe `country`, oppure solo le aree, mai entrambe.
 - Le `subregion` sono parte del loro paese: non sommarle insieme alla riga del paese.
 - Per analisi sui singoli porti usare `port_kind = port`.
 - Il codice partner `NA` (Namibia) viene letto da pandas come valore mancante: aprire il file con `keep_default_na=False`.
