@@ -51,14 +51,20 @@ python src/build_port_coordinates.py  # coordinate dei porti in data/processed
 python src/build_country_centroids.py # punto di riferimento di ogni paese in data/processed
 ```
 
-## Fonti
-- Eurostat, [trasporto merci su strada](https://ec.europa.eu/eurostat/statistics-explained/index.php/Road_freight_transport_statistics) e statistiche sui porti marittimi (`mar_go_am_*`).
-- Coordinate dei porti: [World Port Index](https://msi.nga.mil/Publications/WPI) (NGA) e [UN/LOCODE](https://unece.org/trade/cefact/unlocode-code-list-country-and-territory) (UNECE), nelle copie di [datahub.io](https://datahub.io/core/world-port-index). Condizioni di riuso da verificare prima della pubblicazione finale.
-- Punti di Taiwan e Kosovo: [Natural Earth](https://www.naturalearthdata.com/) (dominio pubblico).
-- Punti dei paesi: © EuroGeographics per i confini amministrativi, tramite [Eurostat GISCO](https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics).
-- Posizione di 35 porti minori: [EMODnet Human Activities](https://emodnet.ec.europa.eu/en/human-activities) (livello `portlocations`, dal dataset GISCO di Eurostat). Condizioni di riuso da verificare.
-- Posizione di 5 porti minori: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors (licenza ODbL), approssimata al centro abitato.
-- Il riuso richiede la citazione della fonte. Le condizioni vanno verificate sul sito Eurostat prima della pubblicazione finale.
+## Fonti e licenze
+Condizioni verificate il 20 dicembre 2026 sulle pagine ufficiali o sui metadati delle fonti.
+
+| Fonte | Uso nel progetto | Licenza o condizioni |
+|---|---|---|
+| [Eurostat](https://ec.europa.eu/eurostat/en/help/copyright-notice): trasporto merci su strada e statistiche sui porti (`mar_go_am_*`) | Tutti i flussi | Riuso libero, anche commerciale, **citando la fonte** (Decisione 2011/833/UE). Le modifiche ai dati vanno dichiarate e va inclusa una clausola di non responsabilità di Eurostat. I dati su paesi fuori da UE, EFTA e paesi candidati (per esempio Stati Uniti, Cina) **non si possono riusare a scopo commerciale**: il progetto è di portfolio, senza scopo commerciale. |
+| [World Port Index](https://msi.nga.mil/Publications/WPI) (NGA), copia di [datahub.io](https://github.com/datasets/world-port-index) | Coordinate di 276 porti | Pubblico dominio negli Stati Uniti (opera del governo federale, 17 U.S.C. 105), secondo i metadati della copia. |
+| [UN/LOCODE](https://unlocode.unece.org/) (UNECE), copia di [datahub.io](https://github.com/datasets/un-locode) | Coordinate di 162 porti | **Licenza non chiara.** Le condizioni del sito consentono l'uso personale e non commerciale, senza ridistribuzione né opere derivate. Il piè di pagina parla di CC BY 4.0 per gli standard UN/CEFACT, ma non dice se vale per la lista. Il progetto è non commerciale. Il file originale non è nel repository (`data/raw/unlocode/` è escluso da Git). |
+| [EMODnet Human Activities](https://emodnet.ec.europa.eu/en/human-activities), livello `portlocations` | Coordinate di 35 porti | CC BY 4.0 (record "Main Ports" del catalogo EMODnet, che contiene il livello). Autori dei dati: Eurofish International Organisation e Cogea Srl, a partire dai dati Eurostat. |
+| [Natural Earth](https://www.naturalearthdata.com/) | Punti di Taiwan e Kosovo | Pubblico dominio. |
+| © EuroGeographics, tramite [Eurostat GISCO](https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics) | Punti dei paesi (confini) | La pagina GISCO dice che vale la nota di copyright di Eurostat (citazione della fonte) e che alcuni dataset hanno **regole specifiche**, che non siamo riusciti a leggere. Da una ricerca risulta uso non commerciale con avviso di copyright visibile. Da controllare a mano prima di pubblicare. |
+| © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors | Posizione di 5 porti minori (approssimata al centro abitato) | ODbL: citare la fonte. |
+
+I file originali di UN/LOCODE, World Port Index e GISCO non sono nel repository. In `data/processed/port_coordinates.csv` e `country_centroids.csv` compaiono però le coordinate ricavate da queste fonti: la colonna `coord_source` (o `source`) dice da quale vengono.
 
 ## Flusso di lavoro Git
 ```powershell
