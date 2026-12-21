@@ -72,6 +72,26 @@ def fetch_road() -> pd.DataFrame:
                "thousand_tonnes"]].sort_values(["year", "origin", "destination"])
 
 
+def classify_ports(df: pd.DataFrame) -> pd.DataFrame:
+    """Toglie i totali nazionali e aggiunge `port_kind`, `port_locode` e `partner_kind`."""
+    # Tolgo i totali nazionali (codice di 2 lettere) e classifico le altre voci:
+    #   port        = porto singolo, codice CC_<area><LOCODE>, es. NL_0NLRTM (Rotterdam)
+    #   other_ports = voce "altri porti" di un'area
+    #   area        = aggregato di costa (es. DE_1 "Germany: North Sea")
+    df = df[df["port"].str.len() > 2].copy()
+    df["port_kind"] = "port"
+    df.loc[df["port_name"].str.contains("other ports", case=False, na=False), "port_kind"] = "other_ports"
+    df.loc[~df["port"].str.fullmatch(r"[A-Z]{2}_\d[A-Z0-9]{5}"), "port_kind"] = "area"
+    df["port_locode"] = df["port"].str[-5:].where(df["port_kind"] == "port")
+    # Partner: TOTAL (somma, da non sommare ai singoli), paese, sotto-area di un paese (es. US_3), ignoto
+    df["partner_kind"] = "country"
+    df.loc[df["partner"].str.contains("_"), "partner_kind"] = "subregion"
+    df.loc[df["partner"] == "CN_X_HK", "partner_kind"] = "country"  # Cina esclusa Hong Kong: è la Cina intera
+    df.loc[df["partner"] == "TOTAL", "partner_kind"] = "total"
+    df.loc[df["partner"].isin(["UNK"]) | df["partner"].str.endswith("_NSP"), "partner_kind"] = "unknown"
+    return df
+
+
 def fetch_ports() -> pd.DataFrame:
     print("Porti: mar_go_am_<paese> ...")
     frames = []
@@ -93,21 +113,7 @@ def fetch_ports() -> pd.DataFrame:
     df = df.rename(columns={"rep_mar": "port", "par_mar": "partner", "direct": "direction",
                             "time": "year", "value": "thousand_tonnes"})
     df["year"] = df["year"].astype(int)
-    # Tolgo i totali nazionali (codice di 2 lettere) e classifico le altre voci:
-    #   port        = porto singolo, codice CC_<area><LOCODE>, es. NL_0NLRTM (Rotterdam)
-    #   other_ports = voce "altri porti" di un'area
-    #   area        = aggregato di costa (es. DE_1 "Germany: North Sea")
-    df = df[df["port"].str.len() > 2].copy()
-    df["port_kind"] = "port"
-    df.loc[df["port_name"].str.contains("other ports", case=False, na=False), "port_kind"] = "other_ports"
-    df.loc[~df["port"].str.fullmatch(r"[A-Z]{2}_\d[A-Z0-9]{5}"), "port_kind"] = "area"
-    df["port_locode"] = df["port"].str[-5:].where(df["port_kind"] == "port")
-    # Partner: TOTAL (somma, da non sommare ai singoli), paese, sotto-area di un paese (es. US_3), ignoto
-    df["partner_kind"] = "country"
-    df.loc[df["partner"].str.contains("_"), "partner_kind"] = "subregion"
-    df.loc[df["partner"] == "CN_X_HK", "partner_kind"] = "country"  # Cina esclusa Hong Kong: è la Cina intera
-    df.loc[df["partner"] == "TOTAL", "partner_kind"] = "total"
-    df.loc[df["partner"].isin(["UNK"]) | df["partner"].str.endswith("_NSP"), "partner_kind"] = "unknown"
+    df = classify_ports(df)
     return df[["year", "country", "port", "port_locode", "port_name", "port_kind", "direction",
                "partner", "partner_name", "partner_kind", "thousand_tonnes"]].sort_values(
         ["year", "country", "port", "direction", "partner"])

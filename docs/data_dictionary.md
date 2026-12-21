@@ -33,6 +33,22 @@ Merci dei porti principali. Tabelle `mar_go_am_<paese>`, tutti i tipi di carico 
 | `partner_kind` | `country` = paese; `subregion` = sotto-area di un paese (es. `US_3`); `total` = totale di tutti i partner; `unknown` = non noto o non specificato (`UNK`, `*_NSP`) |
 | `thousand_tonnes` | Migliaia di tonnellate |
 
+## data/raw/eurostat/port_flows_by_cargo.csv
+Come `port_flows.csv`, ma divisa per tipo di merce. Scaricato con `src/fetch_port_cargo.py` (tabelle `mar_go_am_<paese>`, 2023–2025). 236.824 righe. **Non è nel repository** (23 MB, escluso da `.gitignore`): chi lancia lo script ottiene lo stesso file.
+
+Colonne come in `port_flows.csv`, più:
+
+| Colonna | Significato |
+|---|---|
+| `cargo` | `TOTAL`, `LBK` (rinfuse liquide), `DBK` (rinfuse secche), `LCNT` (container grandi), `RO_MSP` (ro-ro, unità semoventi), `RO_MNSP` (ro-ro, unità non semoventi), `OTH` (altro), `UNK` (tipo sconosciuto) |
+| `cargo_name` | Nome della categoria in inglese |
+
+- La riga `TOTAL` è già la somma delle altre categorie: non sommarle insieme. Le righe `TOTAL` sono identiche a quelle di `port_flows.csv` (81.659 righe, nessuna differenza).
+- Controllo: per 65.442 combinazioni su 69.642 la somma delle categorie coincide con `TOTAL` entro l'1%. Le altre 4.200 pesano lo 0,46% del volume e hanno scarti di pochi migliaia di tonnellate (arrotondamenti di Eurostat).
+- Composizione dei porti nel 2025 (quota sul totale). In entrata: rinfuse liquide 43,8%, rinfuse secche 22,0%, container 20,4%, ro-ro 9,2%, altro 4,2%. In uscita: container 34,0%, rinfuse liquide 24,6%, rinfuse secche 17,1%, ro-ro 17,5%, altro 5,9%.
+- Le categorie sono quelle del trasporto marittimo di Eurostat: non sono i gruppi merceologici (cereali, carbone...).
+- Non è ancora stata usata nelle analisi né nelle tabelle elaborate.
+
 ## data/processed/port_flows_clean.csv
 Come `port_flows.csv`, ma con i tre "porti" raggruppati da Eurostat sostituiti dalle sedi singole.
 Creato da `src/split_grouped_ports.py`. Ha le stesse colonne di `port_flows.csv` più tre:

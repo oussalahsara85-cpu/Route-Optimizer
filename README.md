@@ -15,6 +15,7 @@ Tutti i dati sono **reali**, scaricati dall'API pubblica di Eurostat con [src/fe
 | `data/raw/eurostat/road_flows.csv` | Tonnellate di merci su strada tra coppie di paesi europei (tabella `road_go_ia_lgtt`, 2021–2025) |
 | `data/raw/eurostat/port_flows.csv` | Tonnellate in entrata e in uscita per porto e paese partner (tabelle `mar_go_am_<paese>`, 2023–2025) |
 
+| `data/raw/eurostat/port_flows_by_cargo.csv` | Come `port_flows.csv`, con il tipo di merce (rinfuse liquide e secche, container, ro-ro, altro). **Non è su GitHub** (23 MB): si rigenera con `src/fetch_port_cargo.py` |
 | `data/processed/port_flows_clean.csv` | Flussi dei porti con i tre gruppi divisi in sedi singole (quote stimate) |
 | `data/processed/port_coordinates.csv` | Coordinate di 478 porti su 480, con la fonte di ciascuna |
 | `data/processed/country_centroids.csv` | Un punto di riferimento per paese |
@@ -49,6 +50,14 @@ Ogni flusso tra due paesi compare due volte: come uscita dichiarata dal porto di
 
 Non sappiamo quale dei due lati sia più affidabile, quindi nelle analisi non si sommano né si fondono: ogni analisi dichiara il lato usato. I flussi tra due paesi che trasmettono i dati vanno disegnati da un solo lato, e i flussi nazionali (da un porto a un altro dello stesso paese, 206 e 217 milioni di tonnellate in uscita e in entrata nel 2025) compaiono ai due capi.
 
+**Dati stradali: cosa misurano**
+Fonte: [metadati Eurostat `road_go`](https://ec.europa.eu/eurostat/cache/metadata/en/road_go_esms.htm), letti il 21 dicembre 2026.
+- Il dato (`road_go_ia_lgtt`) è la merce **caricata dai veicoli registrati nel paese che dichiara** e scaricata in un altro paese. **Non misura il traffico totale su un corridoio**: i camion di un terzo paese sono in un'altra tabella, che non usiamo. Per esempio "Polonia → Germania" è merce caricata in Polonia da camion polacchi.
+- È un'**indagine a campione**. Per i paesi grandi e per i totali l'errore standard è sotto il 5%; per i singoli corridoi piccoli può essere più alto (Eurostat non dà un valore). Eurostat segnala anche una **sottostima nota** della merce dichiarata.
+- I veicoli piccoli (sotto 2–3,5 tonnellate, secondo il paese) non sono coperti.
+- Nel 2022 e nel 2023 manca la Macedonia del Nord.
+- **Anomalia: Cechia.** Il carico in uscita dalla Cechia cresce del 34,9% nel 2025 (27.078 → 36.531 mila tonnellate), mentre tutti gli altri paesi insieme sono a +0,2%. Il salto è concentrato su Germania (+42%), Austria (+103%) e Slovacchia (+52%). I metadati della Cechia dichiarano la serie comparabile dal 2004 e non indicano interruzioni: la causa non è nota (crescita reale, cambio di campione o errore di dichiarazione). Nelle analisi il corridoio Cechia → Germania (+78% in cinque anni) è trattato come anomalia, non come tendenza.
+
 **Perché non c'è una mappa porto → porto**
 Con i dati disponibili non si possono ricavare coppie di porti. Una stima proporzionale esiste (vedi [docs/metodo_stima_destinazioni.md](docs/metodo_stima_destinazioni.md)) ma, sulle 331 coppie di paesi tra paesi che trasmettono i dati, solo il 2,8% del volume va verso un paese con un unico porto di arrivo e solo il 9,4% ha un porto di arrivo con almeno l'80% della quota. Per il 59% del volume il primo porto di arrivo ha meno del 50%: la stima ripeterebbe in gran parte la dimensione dei porti. **Non è usata come risultato**; se verrà aggiunta, sarà un livello separato e dichiarato come stima.
 
@@ -57,7 +66,7 @@ Con i dati disponibili non si possono ricavare coppie di porti. Una stima propor
 - I 13 porti con copertura dell'import sotto il 95% e i 5 sopra il 101%.
 - Le quote di divisione dei tre gruppi: molto datate per Zeeland (2010) e diverse tra entrata e uscita per Le Havre/Rouen (84/16 in entrata, 55/45 in uscita).
 - Eolie, Föhr e Avedore Rastofhavn (posizione approssimata da OpenStreetMap), Falconara (raffineria, i terminali veri sono in mare) e Playa Blanca.
-- I dati stradali: non sono stati ancora controllati come quelli dei porti (stesso confronto tra dichiarazioni, valori mancanti, zeri).
+- I dati stradali: letta la metodologia, restano da controllare le 109 righe a zero e l'anomalia della Cechia (se è crescita reale, un cambio di campione o un errore). Non esiste un secondo lato per il confronto tra dichiarazioni.
 - Licenza di UN/LOCODE (non chiara) e regole specifiche dei confini GISCO.
 
 ## Struttura
@@ -80,6 +89,7 @@ python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 python src/fetch_eurostat.py          # scarica i dati in data/raw/eurostat
+python src/fetch_port_cargo.py      # flussi dei porti per tipo di merce
 python src/split_grouped_ports.py     # divide i tre porti raggruppati in sedi singole
 python src/build_port_coordinates.py  # coordinate dei porti in data/processed
 python src/build_country_centroids.py # punto di riferimento di ogni paese in data/processed

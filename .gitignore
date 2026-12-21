@@ -8,6 +8,8 @@ data/raw/unlocode/
 data/raw/wpi/
 data/raw/gisco/
 data/raw/naturalearth/
+# 23 MB, si rigenera con src/fetch_port_cargo.py
+data/raw/eurostat/port_flows_by_cargo.csv
 .DS_Store
 Thumbs.db
 .claude/settings.local.json
