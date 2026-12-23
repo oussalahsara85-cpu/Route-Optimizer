@@ -117,6 +117,7 @@ Condizioni verificate il 20 dicembre 2026 sulle pagine ufficiali o sui metadati 
 | [Natural Earth](https://www.naturalearthdata.com/) | Punti di Taiwan e Kosovo | Pubblico dominio. |
 | © EuroGeographics, tramite [Eurostat GISCO](https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics) | Punti dei paesi (confini) | La pagina GISCO dice che vale la nota di copyright di Eurostat (citazione della fonte) e che alcuni dataset hanno **regole specifiche**, che non siamo riusciti a leggere. Da una ricerca risulta uso non commerciale con avviso di copyright visibile. Da controllare a mano prima di pubblicare. |
 | © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors | Posizione di 4 porti minori (approssimata) | ODbL: citare la fonte. |
+| [OpenFreeMap](https://openfreemap.org/) © [OpenMapTiles](https://openmaptiles.org/), dati di OpenStreetMap | Sfondo della mappa di prova | Gratuito, anche per uso commerciale, con attribuzione obbligatoria a OpenMapTiles e OpenStreetMap ([condizioni](https://openfreemap.org/tos/), verificate il 23 dicembre 2026). Lo sfondo si carica da internet quando si apre la mappa. |
 
 I file originali di UN/LOCODE, World Port Index e GISCO non sono nel repository. In `data/processed/port_coordinates.csv` e `country_centroids.csv` compaiono però le coordinate ricavate da queste fonti: la colonna `coord_source` (o `source`) dice da quale vengono.
 
