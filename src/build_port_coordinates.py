@@ -32,6 +32,7 @@ EMODNET_PORTS = {
     "DENRD": (53.700500, 7.165894, "GISCO"),            # Norderney
     "FI002": (60.436514, 26.885793, "Port of HaminaKotka"),  # HaminaKotka (Mussalo; include anche Hamina)
     "DKAVE": (55.601074, 12.482910, "GISCO"),           # Avedøreværkets Havn
+    "DKARH": (55.601074, 12.482910, "GISCO, punto di Avedøreværkets Havn: stessa area portuale"),  # Avedore Rastofhavn
     "DKTHR": (54.658000, 11.352426, "Tunnel Harbour Rødbyhavn"),  # Tunnel Port Rødby
     "GRPTR": (37.499878, 23.450684, "GISCO"),           # Poros Troizinias
     "GRSKO": (39.124512, 23.729492, "GISCO"),           # Skopelos
@@ -71,10 +72,9 @@ EMODNET_PORTS = {
 # o l'impianto, non il molo. Dati (c) OpenStreetMap contributors, licenza ODbL.
 # Chiave = codice porto Eurostat senza prefisso paese; valore = (lat, lon, luogo cercato).
 OSM_PLACES = {
-    "DE017": (54.7174, 8.4958, "Föhr"),
-    "DKARH": (55.6314, 12.4602, "Avedøre"),
-    "ESQLY": (28.8632, -13.8299, "Playa Blanca"),
-    "IT004": (38.4693, 14.9565, "Lipari"),
+    "DE017": (54.69121, 8.57278, "Wyk auf Föhr, molo dei traghetti (ipotesi: porto dell'isola)"),
+    "ESQLY": (28.8581, -13.83482, "Estación Marítima del Puerto de Playa Blanca"),
+    "IT004": (38.4693, 14.9565, "Lipari (ipotesi: la serie di Lipari fino al 2018 continua come Eolie)"),
     "ITFAL": (43.6391, 13.3789, "Raffineria API, Falconara Marittima"),  # terminali in mare non localizzati
 }
 

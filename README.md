@@ -65,7 +65,7 @@ Con i dati disponibili non si possono ricavare coppie di porti. Una stima propor
 - La causa dello scarto tra le dichiarazioni di partenza e di arrivo (coppia Paesi Bassi → Spagna e altre).
 - I 13 porti con copertura dell'import sotto il 95% e i 5 sopra il 101%.
 - Le quote di divisione dei tre gruppi: molto datate per Zeeland (2010) e diverse tra entrata e uscita per Le Havre/Rouen (84/16 in entrata, 55/45 in uscita).
-- Eolie, Föhr e Avedore Rastofhavn (posizione approssimata da OpenStreetMap), Falconara (raffineria, i terminali veri sono in mare) e Playa Blanca.
+- Le ipotesi sulla posizione di Föhr (porto dei traghetti di Wyk), Eolie (porto di Lipari) e Avedore Rastofhavn (area del porto di Avedøreværket), e il punto di Falconara (sulla costa, i terminali sono in mare). Falconara e Ancona restano porti separati, come in Eurostat.
 - I dati stradali: letta la metodologia, restano da controllare le 109 righe a zero e l'anomalia della Cechia (se è crescita reale, un cambio di campione o un errore). Non esiste un secondo lato per il confronto tra dichiarazioni.
 - Licenza di UN/LOCODE (non chiara) e regole specifiche dei confini GISCO.
 
@@ -104,10 +104,10 @@ Condizioni verificate il 20 dicembre 2026 sulle pagine ufficiali o sui metadati 
 | [Eurostat](https://ec.europa.eu/eurostat/en/help/copyright-notice): trasporto merci su strada e statistiche sui porti (`mar_go_am_*`) | Tutti i flussi | Riuso libero, anche commerciale, **citando la fonte** (Decisione 2011/833/UE). Le modifiche ai dati vanno dichiarate e va inclusa una clausola di non responsabilità di Eurostat. I dati su paesi fuori da UE, EFTA e paesi candidati (per esempio Stati Uniti, Cina) **non si possono riusare a scopo commerciale**: il progetto è di portfolio, senza scopo commerciale. |
 | [World Port Index](https://msi.nga.mil/Publications/WPI) (NGA), copia di [datahub.io](https://github.com/datasets/world-port-index) | Coordinate di 276 porti | Pubblico dominio negli Stati Uniti (opera del governo federale, 17 U.S.C. 105), secondo i metadati della copia. |
 | [UN/LOCODE](https://unlocode.unece.org/) (UNECE), copia di [datahub.io](https://github.com/datasets/un-locode) | Coordinate di 162 porti | **Licenza non chiara.** Le condizioni del sito consentono l'uso personale e non commerciale, senza ridistribuzione né opere derivate. Il piè di pagina parla di CC BY 4.0 per gli standard UN/CEFACT, ma non dice se vale per la lista. Il progetto è non commerciale. Il file originale non è nel repository (`data/raw/unlocode/` è escluso da Git). |
-| [EMODnet Human Activities](https://emodnet.ec.europa.eu/en/human-activities), livello `portlocations` | Coordinate di 35 porti | CC BY 4.0 (record "Main Ports" del catalogo EMODnet, che contiene il livello). Autori dei dati: Eurofish International Organisation e Cogea Srl, a partire dai dati Eurostat. |
+| [EMODnet Human Activities](https://emodnet.ec.europa.eu/en/human-activities), livello `portlocations` | Coordinate di 36 porti | CC BY 4.0 (record "Main Ports" del catalogo EMODnet, che contiene il livello). Autori dei dati: Eurofish International Organisation e Cogea Srl, a partire dai dati Eurostat. |
 | [Natural Earth](https://www.naturalearthdata.com/) | Punti di Taiwan e Kosovo | Pubblico dominio. |
 | © EuroGeographics, tramite [Eurostat GISCO](https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics) | Punti dei paesi (confini) | La pagina GISCO dice che vale la nota di copyright di Eurostat (citazione della fonte) e che alcuni dataset hanno **regole specifiche**, che non siamo riusciti a leggere. Da una ricerca risulta uso non commerciale con avviso di copyright visibile. Da controllare a mano prima di pubblicare. |
-| © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors | Posizione di 5 porti minori (approssimata al centro abitato) | ODbL: citare la fonte. |
+| © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors | Posizione di 4 porti minori (approssimata) | ODbL: citare la fonte. |
 
 I file originali di UN/LOCODE, World Port Index e GISCO non sono nel repository. In `data/processed/port_coordinates.csv` e `country_centroids.csv` compaiono però le coordinate ricavate da queste fonti: la colonna `coord_source` (o `source`) dice da quale vengono.
 

@@ -9,7 +9,7 @@ CY_0CYDHK,CYDHK,Dekeleia,CY,34.9667,33.7167,world_port_index
 CY_0CYLCA,CYLCA,Larnaka,CY,34.9167,33.65,world_port_index
 CY_0CYLMS,CYLMS,Lemesos,CY,34.6489,33.0197,world_port_index
 CY_0CYZYY,CYZYY,Zygi,CY,34.7333,33.3333,unlocode
-DE_1DE017,DE017,Föhr,DE,54.7174,8.4958,openstreetmap (Föhr)
+DE_1DE017,DE017,Föhr,DE,54.69121,8.57278,"openstreetmap (Wyk auf Föhr, molo dei traghetti (ipotesi: porto dell'isola))"
 DE_1DE76Y,DE76Y,Esens,DE,53.65,7.6,unlocode
 DE_1DEAGE,DEAGE,Wangerooge,DE,53.8,7.9,unlocode
 DE_1DEBKE,DEBKE,Brake,DE,53.3333,8.4833,world_port_index
@@ -278,7 +278,7 @@ ES_2ESMOT,ESMOT,Motril,ES,36.75,-3.5167,world_port_index
 ES_2ESPAL,ESPAL,Palamós,ES,41.8333,3.1167,world_port_index
 ES_2ESPMI,ESPMI,Palma de Mallorca,ES,39.5667,2.6333,world_port_index
 ES_2ESQFU,ESQFU,Corralejo,ES,28.7415,-13.863,emodnet (Marine Traffic)
-ES_2ESQLY,ESQLY,Playa Blanca,ES,28.8632,-13.8299,openstreetmap (Playa Blanca)
+ES_2ESQLY,ESQLY,Playa Blanca,ES,28.8581,-13.83482,openstreetmap (Estación Marítima del Puerto de Playa Blanca)
 ES_2ESSCT,ESSCT,Santa Cruz de Tenerife,ES,28.4667,-16.2333,world_port_index
 ES_2ESSVQ,ESSVQ,Sevilla,ES,37.3667,-6.0,world_port_index
 ES_2ESTAR,ESTAR,Tarragona,ES,41.1,1.2333,world_port_index
@@ -342,7 +342,7 @@ IE_0IENRS,IENRS,New Ross,IE,52.3833,-6.95,world_port_index
 IE_0IEORK,IEORK,Cork,IE,51.85,-8.2667,world_port_index
 IE_0IEROS,IEROS,Rosslare Harbour,IE,52.255493,-6.338623,emodnet (GISCO)
 IE_0IEWAT,IEWAT,Waterford,IE,52.2667,-7.1167,world_port_index
-IT_0IT004,IT004,Eolie,IT,38.4693,14.9565,openstreetmap (Lipari)
+IT_0IT004,IT004,Eolie,IT,38.4693,14.9565,openstreetmap (Lipari (ipotesi: la serie di Lipari fino al 2018 continua come Eolie))
 IT_0ITAOI,ITAOI,Ancona,IT,43.629,13.494,world_port_index
 IT_0ITAUG,ITAUG,Augusta,IT,37.2167,15.2333,world_port_index
 IT_0ITBDS,ITBDS,Brindisi,IT,40.65,17.9833,world_port_index
@@ -474,7 +474,7 @@ FR_1FRROS,FRROS,Roscoff,FR,48.7333,-3.9833,world_port_index
 FR_2FRNCE,FRNCE,Nice,FR,43.7,7.2833,world_port_index
 FR_3GFCAY,GFCAY,Cayenne,FR,4.9333,-52.3333,unlocode
 LV_0LVSKU,LVSKU,Skulte,LV,57.3167,24.4333,unlocode
-DK_0DKARH,DKARH,Avedore Rastofhavn,DK,55.6314,12.4602,openstreetmap (Avedøre)
+DK_0DKARH,DKARH,Avedore Rastofhavn,DK,55.601074,12.48291,"emodnet (GISCO, punto di Avedøreværkets Havn: stessa area portuale)"
 DK_0DKKAL,DKKAL,Kalundborg,DK,55.6833,11.1,world_port_index
 IE_0IEGRN,IEGRN,Greenore,IE,54.0333,-6.1333,world_port_index
 IT_0ITATX,ITATX,Arbatax,IT,39.9333,9.7,world_port_index
