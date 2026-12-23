@@ -56,7 +56,16 @@ Fonte: [metadati Eurostat `road_go`](https://ec.europa.eu/eurostat/cache/metadat
 - È un'**indagine a campione**. Per i paesi grandi e per i totali l'errore standard è sotto il 5%; per i singoli corridoi piccoli può essere più alto (Eurostat non dà un valore). Eurostat segnala anche una **sottostima nota** della merce dichiarata.
 - I veicoli piccoli (sotto 2–3,5 tonnellate, secondo il paese) non sono coperti.
 - Nel 2022 e nel 2023 manca la Macedonia del Nord.
-- **Anomalia: Cechia.** Il carico in uscita dalla Cechia cresce del 34,9% nel 2025 (27.078 → 36.531 mila tonnellate), mentre tutti gli altri paesi insieme sono a +0,2%. Il salto è concentrato su Germania (+42%), Austria (+103%) e Slovacchia (+52%). I metadati della Cechia dichiarano la serie comparabile dal 2004 e non indicano interruzioni: la causa non è nota (crescita reale, cambio di campione o errore di dichiarazione). Nelle analisi il corridoio Cechia → Germania (+78% in cinque anni) è trattato come anomalia, non come tendenza.
+- **Anomalia: Cechia.** Il carico in uscita dalla Cechia cresce del 34,9% nel 2025 (27.078 → 36.531 mila tonnellate), mentre tutti gli altri paesi insieme sono a +0,2%. Cosa abbiamo verificato (Eurostat `road_go_iq_ltt`, `road_go_ta_tott`, `road_go_ia_ugtt`):
+  - *È un cambio di livello, non un picco.* Verso Germania, Austria e Slovacchia la merce passa da circa 3.100–5.000 mila tonnellate a trimestre (2021–2024) a 6.700–7.400 dal primo trimestre del 2025, e resta lì per cinque trimestri.
+  - *Riguarda tutto il trasporto internazionale ceco (2024 → 2025):* merce caricata in Cechia +35,2%, scaricata in Cechia +33,6%, cross-trade +17,4%, cabotaggio +22,2%. Il trasporto interno ceco è a +0,9%.
+  - *Le tonnellate crescono più dei tonnellate-chilometro* (+35% contro +12% per la merce in uscita): la distanza media scende da 630 a 521 km.
+  - *Non è un errore di Eurostat o nostro:* il Ministero dei Trasporti ceco riporta lo stesso aumento (merce internazionale +30,8%).
+  - *Sulle stesse rotte, i camion degli altri paesi non crescono:* camion tedeschi (da CZ a DE) −3%, slovacchi −3%, austriaci +9% (base piccola), mentre i camion cechi sono a +42% (Germania), +103% (Austria), +52% (Slovacchia). Il salto sembra specifico dei camion cechi o dei loro dati, ma il controllo non è conclusivo (i camion stranieri trasportano molto meno, e anche i loro dati sono a campione).
+  - *Anche nel 2020 c'è un salto simile* (tonnellate-chilometro totali +44%, in Europa −1%), mai spiegato nelle fonti che abbiamo letto.
+  - **Cosa non sappiamo:** se è una crescita reale (più viaggi brevi verso i paesi vicini) o un cambio nella raccolta dei dati. I metadati cechi dichiarano la serie comparabile dal 2004 e non indicano interruzioni.
+  - **Peso sui risultati:** il 92% dell'aumento del totale stradale 2024 → 2025 (+2,4%, 10.319 mila tonnellate) viene dalla Cechia; senza la Cechia il totale è a +0,2%. La Cechia pesa il 5,1% del totale nel 2021 e l'8,4% nel 2025. La quota dei primi 10 corridoi (38,0%) cambia poco (37,6% se i flussi cechi restassero al livello 2024).
+  - **Come lo trattiamo:** i dati restano **come dichiarati da Eurostat**, in tutti i totali, che così coincidono con Eurostat. Le variazioni annuali mostrano accanto la versione senza la Cechia, e le tendenze dei corridoi cechi sono segnalate come anomale. Non si traggono conclusioni sul trend del trasporto europeo su strada nel 2025.
 
 **Perché non c'è una mappa porto → porto**
 Con i dati disponibili non si possono ricavare coppie di porti. Una stima proporzionale esiste (vedi [docs/metodo_stima_destinazioni.md](docs/metodo_stima_destinazioni.md)) ma, sulle 331 coppie di paesi tra paesi che trasmettono i dati, solo il 2,8% del volume va verso un paese con un unico porto di arrivo e solo il 9,4% ha un porto di arrivo con almeno l'80% della quota. Per il 59% del volume il primo porto di arrivo ha meno del 50%: la stima ripeterebbe in gran parte la dimensione dei porti. **Non è usata come risultato**; se verrà aggiunta, sarà un livello separato e dichiarato come stima.
@@ -66,7 +75,7 @@ Con i dati disponibili non si possono ricavare coppie di porti. Una stima propor
 - I 13 porti con copertura dell'import sotto il 95% e i 5 sopra il 101%.
 - Le quote di divisione dei tre gruppi: molto datate per Zeeland (2010) e diverse tra entrata e uscita per Le Havre/Rouen (84/16 in entrata, 55/45 in uscita).
 - Le ipotesi sulla posizione di Föhr (porto dei traghetti di Wyk), Eolie (porto di Lipari) e Avedore Rastofhavn (area del porto di Avedøreværket), e il punto di Falconara (sulla costa, i terminali sono in mare). Falconara e Ancona restano porti separati, come in Eurostat.
-- I dati stradali: letta la metodologia, restano da controllare le 109 righe a zero e l'anomalia della Cechia (se è crescita reale, un cambio di campione o un errore). Non esiste un secondo lato per il confronto tra dichiarazioni.
+- I dati stradali: restano da controllare le 109 righe a zero. L'anomalia della Cechia è analizzata (vedi sopra) ma la causa non è nota. Non esiste un secondo lato per il confronto tra dichiarazioni.
 - Licenza di UN/LOCODE (non chiara) e regole specifiche dei confini GISCO.
 
 ## Struttura

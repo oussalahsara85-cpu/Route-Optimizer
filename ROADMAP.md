@@ -22,6 +22,7 @@ Ogni fase termina con un commit su GitHub (vedi "Flusso di lavoro Git" nel READM
 ## Fase 2 – Analisi (solo con dati disponibili)
 - [ ] Notebook `01_flussi_europei.ipynb`: pulizia e KPI
 - [ ] Corridoi stradali: quota dei flussi, concentrazione (per esempio primi 10 corridoi)
+- [ ] Download dei dati trimestrali e dei camion stranieri per la nota sulla Cechia (script riproducibile in `src/`, file in `data/raw/eurostat/`)
 - [ ] Squilibri: merci caricate vs scaricate per paese
 - [ ] Porti: concentrazione per paese e per porto, dipendenza da pochi partner
 - [ ] Confronto strada vs mare per paese
@@ -39,6 +40,11 @@ Ogni fase termina con un commit su GitHub (vedi "Flusso di lavoro Git" nel READM
 - [ ] Esportare CSV puliti in `data/processed/`
 - [ ] Modello dati e misure DAX
 - [ ] Pagine: Panoramica, Corridoi stradali, Porti, Squilibri
+- [ ] Nota sui dati cechi, ben visibile (pagina Corridoi stradali o Panoramica), con due grafici che mostrano l'anomalia:
+  - serie trimestrale 2021–2026 della merce dalla Cechia verso Germania, Austria e Slovacchia (`road_go_iq_ltt`), con il livello che cambia dal primo trimestre del 2025;
+  - confronto 2021–2025 tra camion cechi e camion di quei paesi sulle stesse rotte (`road_go_ia_ugtt`), come indice con 2021 = 100;
+  - testo: cosa sappiamo, cosa no, e la riga "variazione 2024 → 2025 con e senza la Cechia" (+2,4% contro +0,2%);
+  - filtro "Cechia sì/no" per le sole tendenze: i totali sono sempre completi, come in Eurostat
 - [ ] Screenshot e file `.pbix` in `powerbi/`
 
 ## Fase 5 – Portfolio
